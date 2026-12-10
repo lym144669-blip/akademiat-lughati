@@ -1,0 +1,1225 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head><script id="polyfills">
+(function(){var P=Array.prototype,S=String.prototype,O=Object,E=window.Element&&Element.prototype,H=O.prototype.hasOwnProperty;
+function d(o,k,f){if(o&&!o[k])try{O.defineProperty(o,k,{value:f,writable:true,configurable:true})}catch(e){o[k]=f}}
+d(O,'assign',function(t){for(var i=1;i<arguments.length;i++){var s=arguments[i];if(s)for(var k in s)if(H.call(s,k))t[k]=s[k]}return t});
+d(O,'entries',function(o){return O.keys(o).map(function(k){return[k,o[k]]})});d(O,'values',function(o){return O.keys(o).map(function(k){return o[k]})});
+d(O,'fromEntries',function(a){var r={};for(var i=0;i<a.length;i++)r[a[i][0]]=a[i][1];return r});
+d(P,'includes',function(x,f){for(var i=f||0;i<this.length;i++)if(this[i]===x||(x!==x&&this[i]!==this[i]))return true;return false});
+d(P,'find',function(f,t){for(var i=0;i<this.length;i++)if(f.call(t,this[i],i,this))return this[i]});
+d(P,'findIndex',function(f,t){for(var i=0;i<this.length;i++)if(f.call(t,this[i],i,this))return i;return -1});
+d(P,'fill',function(v){for(var i=0;i<this.length;i++)this[i]=v;return this});
+d(P,'flat',function(n){n=n===undefined?1:n;var r=[];(function f(a,l){for(var i=0;i<a.length;i++){if(O.prototype.toString.call(a[i])==='[object Array]'&&l>0)f(a[i],l-1);else r.push(a[i])}})(this,n);return r});
+d(P,'flatMap',function(f,t){return this.map(f,t).flat(1)});
+d(Array,'from',function(a,f,t){var r=[],i=0;if(a&&typeof a.length==='number'){for(;i<a.length;i++)r.push(f?f.call(t,a[i],i):a[i])}else if(a&&typeof a.forEach==='function'){a.forEach(function(v){r.push(f?f.call(t,v,i++):v)})}return r});
+d(S,'includes',function(s,i){return this.indexOf(s,i||0)!==-1});d(S,'startsWith',function(s,p){p=p||0;return this.substr(p,s.length)===s});
+d(S,'endsWith',function(s,l){var t=l===undefined?this.length:l;return this.substring(t-s.length,t)===s});
+d(S,'repeat',function(n){var r='';for(var i=0;i<n;i++)r+=this;return r});
+d(Number,'isNaN',function(v){return typeof v==='number'&&v!==v});d(Number,'isInteger',function(v){return typeof v==='number'&&isFinite(v)&&Math.floor(v)===v});
+if(E){d(E,'matches',E.msMatchesSelector||E.webkitMatchesSelector);
+d(E,'closest',function(s){var e=this;while(e&&e.nodeType===1){if(e.matches(s))return e;e=e.parentNode}return null});
+var mn=function(a){var f=document.createDocumentFragment();for(var i=0;i<a.length;i++)f.appendChild(typeof a[i]==='string'?document.createTextNode(a[i]):a[i]);return f};
+d(E,'prepend',function(){this.insertBefore(mn(arguments),this.firstChild)});d(E,'append',function(){this.appendChild(mn(arguments))});
+d(E,'after',function(){if(this.parentNode)this.parentNode.insertBefore(mn(arguments),this.nextSibling)});d(E,'before',function(){if(this.parentNode)this.parentNode.insertBefore(mn(arguments),this)});
+d(E,'remove',function(){if(this.parentNode)this.parentNode.removeChild(this)})}
+if(window.NodeList&&!NodeList.prototype.forEach)NodeList.prototype.forEach=P.forEach;
+if(typeof Symbol==='function'&&Symbol.iterator){[window.NodeList,window.HTMLCollection].forEach(function(C){if(C&&!C.prototype[Symbol.iterator])C.prototype[Symbol.iterator]=P[Symbol.iterator]})}
+try{localStorage.setItem('__t','1');localStorage.removeItem('__t')}catch(e){var m={},sh={getItem:function(k){return H.call(m,k)?m[k]:null},setItem:function(k,v){m[k]=String(v)},removeItem:function(k){delete m[k]},clear:function(){m={}}};try{O.defineProperty(window,'localStorage',{value:sh,configurable:true})}catch(e2){}}
+})();
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17483d"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>أكاديمية لغتي الذكية | مدرسة بواكير</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Readex+Pro:wght@400;500;600;700&display=swap');
+:root{--pine:#17483d;--pine2:#226451;--leaf:#4d9272;--mint:#eaf4ed;--cream:#faf8f1;--gold:#e5b95f;--ink:#20332d;--muted:#718078;--line:#e4ebe5;--white:#fff;--red:#b94b43;--blue:#edf3fb;--shadow:0 8px 26px rgba(22,65,52,.07)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f6f8f5;color:var(--ink);font-family:'IBM Plex Sans Arabic',sans-serif;font-size:15px}button,input,select,textarea{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #a6cfb2;outline-offset:2px}
+.app{min-height:100vh}.top{height:70px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 4%;padding:0 max(4%,calc((100% - 1200px)/2));position:-webkit-sticky;position:sticky;top:0;z-index:30}.brand{display:flex;align-items:center;grid-gap:10px;gap:10px;font-family:'Readex Pro';font-weight:700;color:var(--pine);font-size:18px}.brandmark{width:42px;height:42px;border-radius:14px;background:linear-gradient(145deg,#17483d,#6ea987);display:grid;place-items:center;color:#fff;font-size:23px;box-shadow:0 6px 15px #17483d25}.topright{display:flex;align-items:center;grid-gap:10px;gap:10px}.userchip{background:#f1f6f1;border:1px solid var(--line);border-radius:30px;padding:7px 12px;font-size:12px;font-weight:700}.btn{border:0;border-radius:12px;padding:11px 16px;font-weight:700;transition:.18s}.btn:hover{transform:translateY(-1px)}.btn.primary{background:var(--pine);color:white}.btn.gold{background:var(--gold);color:#493718}.btn.soft{background:var(--mint);color:var(--pine)}.btn.ghost{background:#fff;border:1px solid var(--line);color:var(--pine)}.btn.danger{background:#fff0ee;color:var(--red)}.btn.small{padding:7px 10px;font-size:12px;border-radius:9px}.layout{width:94%;max-width:1200px;width:min(1200px,94%);margin:24px auto 70px;display:grid;grid-template-columns:225px minmax(0,1fr);grid-gap:22px;gap:22px}.side{align-self:start;position:-webkit-sticky;position:sticky;top:91px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:14px;box-shadow:var(--shadow)}.side-label{font-size:11px;color:#9aa69e;font-weight:700;padding:10px 12px 5px}.navitem{width:100%;display:flex;align-items:center;grid-gap:11px;gap:11px;border:0;background:transparent;color:#52645a;padding:11px 12px;border-radius:12px;text-align:right;font-weight:600;margin:2px 0}.navitem .ico{width:25px;text-align:center;font-size:18px}.navitem.active,.navitem:hover{background:var(--mint);color:var(--pine)}.main{min-width:0}.view{display:none}.view.active{display:block}.welcome{background:linear-gradient(115deg,#143e34,#276d55);color:white;border-radius:24px;padding:30px;display:flex;justify-content:space-between;align-items:center;grid-gap:20px;gap:20px;position:relative;overflow:hidden;box-shadow:0 14px 30px #17483d1c}.welcome:after{content:"";position:absolute;width:250px;height:250px;border:1px solid #ffffff20;border-radius:50%;left:-70px;top:-120px;box-shadow:0 0 0 30px #ffffff09,0 0 0 65px #ffffff06}.welcome h1{font-family:'Readex Pro';font-size:28px;font-size:clamp(24px,3vw,35px);margin:8px 0;line-height:1.5}.welcome p{color:#d8e9df;line-height:1.9;margin:0;max-width:620px}.welcome .art{font-size:88px;z-index:1}.eyebrow{color:#f3d58e;font-weight:700;font-size:12px}.stats{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:12px;gap:12px;margin:17px 0}.stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:15px;display:flex;align-items:center;grid-gap:11px;gap:11px;min-width:0}.stat .sico{width:40px;height:40px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:20px;flex-shrink:0}.stat strong{font-family:'Readex Pro';font-size:22px;color:var(--pine);display:block}.stat small{color:var(--muted);font-size:11px}.sectionhead{display:flex;justify-content:space-between;align-items:end;grid-gap:12px;gap:12px;margin:25px 0 13px}.sectionhead h2{font-family:'Readex Pro';font-size:19px;margin:0}.sectionhead p{margin:3px 0 0;color:var(--muted);font-size:12px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-gap:13px;gap:13px}.card,.panel{background:#fff;border:1px solid var(--line);border-radius:17px;padding:17px;box-shadow:var(--shadow);min-width:0}.card h3{margin:8px 0 5px;font-size:15px}.card p{color:var(--muted);font-size:12px;line-height:1.8;margin:0}.cardicon{width:43px;height:43px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:22px}.pagehead{display:flex;align-items:center;justify-content:space-between;grid-gap:12px;gap:12px;margin:0 0 18px}.pagehead h1{font-family:'Readex Pro';font-size:25px;margin:0}.pagehead p{margin:4px 0 0;color:var(--muted);font-size:12px}.toolbar{display:flex;grid-gap:9px;gap:9px;align-items:center;flex-wrap:wrap}.field{display:grid;grid-gap:5px;gap:5px;margin:10px 0}.field label{font-size:12px;font-weight:700;color:#52645a}.field input,.field select,.field textarea{width:100%;border:1px solid #dce6dd;border-radius:11px;background:#fbfdfb;padding:11px 12px;color:var(--ink);min-width:0}.field input:focus,.field select:focus{border-color:var(--leaf);outline:none;box-shadow:0 0 0 3px #4d927218}.formgrid{display:grid;grid-template-columns:1fr 1fr;grid-gap:10px;gap:10px}.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px}table{border-collapse:collapse;width:100%;min-width:560px;font-size:12px}th,td{text-align:right;padding:12px;border-bottom:1px solid var(--line);white-space:nowrap}th{background:#f7faf7;color:var(--muted);font-weight:700}tr:last-child td{border-bottom:0}.tag{display:inline-flex;background:var(--mint);color:var(--pine2);padding:4px 9px;border-radius:30px;font-size:10px;font-weight:700}.tag.gold{background:#fff5dd;color:#86621e}.tag.red{background:#fff0ed;color:var(--red)}.search{max-width:250px}.lettergrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));grid-gap:9px;gap:9px}.letter{border:1px solid var(--line);background:#fff;border-radius:15px;min-height:85px;display:grid;place-items:center;grid-gap:0;gap:0;padding:8px;color:var(--pine);box-shadow:0 3px 10px #17483d08}.letter b{font-family:'Readex Pro';font-size:30px}.letter small{font-size:10px;color:var(--muted)}.letter:hover,.letter.selected{border-color:var(--leaf);background:var(--mint)}.lesson-detail{display:grid;grid-template-columns:140px 1fr;grid-gap:18px;gap:18px;align-items:center}.bigletter{background:var(--mint);border-radius:20px;min-height:145px;display:grid;place-items:center;color:var(--pine);font-size:85px;font-family:'Readex Pro'}.soundrow{display:flex;grid-gap:9px;gap:9px;flex-wrap:wrap;margin:12px 0}.sound{background:#f7faf7;border:1px solid var(--line);border-radius:12px;padding:10px 13px;font-size:17px;font-weight:700}.sound small{display:block;font-size:10px;color:var(--muted);font-weight:400}.tabs{display:flex;grid-gap:7px;gap:7px;overflow:auto;padding:3px 0 10px}.tab{white-space:nowrap;border:1px solid var(--line);background:white;color:var(--muted);border-radius:30px;padding:8px 13px;font-size:12px;font-weight:700}.tab.active{background:var(--pine);color:white;border-color:var(--pine)}.progress{height:8px;border-radius:20px;background:#edf1ed;overflow:hidden;margin:10px 0}.progress span{display:block;height:100%;background:linear-gradient(90deg,#4d9272,#9dc9a5);border-radius:20px}.quizoptions{display:grid;grid-template-columns:repeat(2,1fr);grid-gap:10px;gap:10px}.option{padding:14px;border:1px solid var(--line);border-radius:12px;background:#fbfdfb;text-align:center;font-weight:700}.option.correct{background:#e8f6ec;border-color:#75b58a;color:#236342}.option.wrong{background:#fff0ed;border-color:#dc9991;color:#a13d32}.feedback{display:none;padding:12px;border-radius:11px;margin-top:12px;font-size:13px}.feedback.show{display:block}.feedback.ok{background:#e8f6ec;color:#236342}.feedback.no{background:#fff0ed;color:#a13d32}.empty{text-align:center;padding:28px;color:var(--muted)}.empty b{display:block;color:var(--ink);margin:7px}.loginpage{min-height:calc(100vh - 70px);display:grid;place-items:center;padding:24px}.loginbox{width:100%;max-width:470px;width:min(470px,100%);background:#fff;border:1px solid var(--line);border-radius:23px;padding:26px;box-shadow:var(--shadow)}.loginbox h1{font-family:'Readex Pro';font-size:23px;margin:8px 0}.loginbox>p{color:var(--muted);font-size:12px;line-height:1.8}.loginmark{width:54px;height:54px;background:var(--mint);border-radius:17px;display:grid;place-items:center;font-size:28px}.notice{background:#fff8e8;border:1px solid #f0e0b8;color:#755b25;padding:12px;border-radius:12px;font-size:11px;line-height:1.8}.modalbg{position:fixed;top:0;right:0;bottom:0;left:0;background:#0c211bd9;z-index:80;display:none;place-items:center;padding:16px}.modalbg.show{display:grid}.modal{background:white;border-radius:20px;width:100%;max-width:560px;width:min(560px,100%);max-height:90vh;overflow:auto;padding:22px}.modalhead{display:flex;align-items:center;justify-content:space-between}.modalhead h2{font-size:19px;margin:0}.xbtn{border:0;background:#f1f5f1;border-radius:9px;padding:7px 11px}.toast{position:fixed;bottom:20px;left:20px;background:#173f35;color:white;border-radius:12px;padding:12px 17px;z-index:100;display:none;box-shadow:var(--shadow);max-width:90vw}.bottomnav{display:none}.footer{text-align:center;color:#87958c;font-size:11px;padding:18px 10px 30px}.footer b{color:var(--pine)}
+@media(max-width:900px){.layout{grid-template-columns:190px 1fr;grid-gap:14px;gap:14px}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.lettergrid{grid-template-columns:repeat(6,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){body{font-size:14px}.top{height:60px;padding:0 4%}.brand{font-size:15px}.brandmark{width:36px;height:36px}.userchip{display:none}.layout{display:block;width:92%;margin:15px auto 90px}.side{display:none}.welcome{padding:22px;border-radius:19px;min-height:190px}.welcome h1{font-size:24px}.welcome p{font-size:12px}.welcome .art{font-size:55px;align-self:flex-end}.stats{grid-gap:8px;gap:8px;margin:12px 0}.stat{padding:10px;grid-gap:8px;gap:8px;border-radius:13px}.stat .sico{width:34px;height:34px;font-size:17px}.stat strong{font-size:18px}.stat small{font-size:10px}.cards{grid-template-columns:1fr 1fr;grid-gap:9px;gap:9px}.card,.panel{padding:13px;border-radius:14px}.pagehead{align-items:flex-start;flex-direction:column}.pagehead h1{font-size:21px}.sectionhead h2{font-size:17px}.lettergrid{grid-template-columns:repeat(4,minmax(0,1fr));grid-gap:7px;gap:7px}.letter{min-height:76px}.letter b{font-size:27px}.lesson-detail{grid-template-columns:85px 1fr;grid-gap:12px;gap:12px}.bigletter{min-height:105px;font-size:60px}.formgrid{grid-template-columns:1fr 1fr;grid-gap:8px;gap:8px}.toolbar{width:100%}.search{max-width:none;flex:1}.bottomnav{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:40;background:#fff;border-top:1px solid var(--line);padding:7px 3% calc(7px + env(safe-area-inset-bottom));justify-content:space-around;box-shadow:0 -5px 20px #163f3510}.bottomnav button{background:transparent;color:#738078;display:grid;justify-items:center;grid-gap:2px;gap:2px;font-size:10px;padding:3px 7px;min-width:52px}.bottomnav button span{font-size:19px}.bottomnav button.active{color:var(--pine);font-weight:700}.quizoptions{grid-template-columns:1fr 1fr}.loginpage{min-height:calc(100vh - 60px)}.loginbox{padding:20px}.footer{padding-bottom:95px}}
+@media(max-width:370px){.cards{grid-template-columns:1fr}.lettergrid{grid-template-columns:repeat(4,1fr)}.welcome .art{display:none}}
+
+.lesson-top{align-items:center!important;background:linear-gradient(135deg,#eaf5ef,#f8f5e9);border:1px solid #dcebe2;border-radius:24px;padding:22px!important;margin-bottom:18px}
+.lesson-kicker{font-size:12px;color:#668579;font-weight:800;margin-top:18px}
+.lesson-mark{width:76px;height:76px;border-radius:24px;background:#fff;display:grid;place-items:center;font-size:38px;box-shadow:0 8px 24px #173e3212}
+.lesson-sheet{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px;padding:clamp(18px,4vw,34px);box-shadow:0 12px 34px #173e320b}
+.lesson-sheet-head{display:flex;grid-gap:9px;gap:9px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.lesson-body{font-size:19px;line-height:2.15;color:var(--ink);padding:22px 2px;white-space:pre-wrap}
+.lesson-body p{margin:0 0 16px}
+.lesson-body .lesson-example{background:#f1f8f4;border:1px solid #dcebe2;border-radius:17px;padding:16px;margin:14px 0;font-size:21px;font-weight:800;color:#155344;text-align:center}
+.lesson-audio{display:flex;align-items:center;justify-content:space-between;grid-gap:14px;gap:14px;flex-wrap:wrap;background:#f3f8f5;border:1px solid #e0eee5;border-radius:18px;padding:16px}
+.lesson-audio p{margin:5px 0 0;color:var(--muted);font-size:13px}
+.lesson-audio-hint{padding:12px 15px;margin-top:10px;border-radius:12px;background:#fff8e8;color:#765a22;font-size:13px;line-height:1.8}
+.lesson-actions{display:flex;grid-gap:10px;gap:10px;flex-wrap:wrap;margin-top:20px}
+#toast{bottom:calc(86px + env(safe-area-inset-bottom,0px));max-width:92vw;max-width:min(92vw,520px);z-index:9999}
+@media(max-width:600px){.lesson-top{padding:17px!important}.lesson-mark{width:58px;height:58px;font-size:30px}.lesson-body{font-size:18px}.lesson-sheet{padding:17px}}
+</style>
+<style id="modern">
+:root{--surf:#fff;--glass:rgba(255,255,255,.78);--grad:linear-gradient(135deg,#17483d,#2f8a69)}
+[data-theme=dark]{--pine:#7fd1ae;--pine2:#9be0c2;--mint:#173a30;--cream:#10241e;--ink:#e8f5ee;--muted:#9fb9ac;--line:#244a3d;--surf:#112c24;--glass:rgba(17,44,36,.78);--shadow:0 8px 26px rgba(0,0,0,.35)}
+body{background:radial-gradient(900px 500px at 90% -10%,#c9ead8 0,transparent 60%),radial-gradient(700px 500px at -10% 30%,#fbefc9 0,transparent 55%),#f6f8f5;background-attachment:fixed}
+[data-theme=dark] body{background:radial-gradient(900px 500px at 90% -10%,#14493a 0,transparent 60%),#0c1f19;background-attachment:fixed}
+.top{background:var(--glass)!important;-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4)}
+.brandmark{background:var(--grad)!important}
+.btn.primary{background:var(--grad);box-shadow:0 6px 16px #17483d33}[data-theme=dark] .btn.primary{color:#06251b;background:linear-gradient(135deg,#7fd1ae,#4cae88)}
+.btn:active{transform:scale(.97)}
+.side,.card,.panel,.stat,.loginbox,.modal,.tablewrap{background:var(--surf)!important;border-color:var(--line)!important}
+.card,.panel,.stat{border-radius:22px!important;transition:transform .25s,box-shadow .25s}
+.card:hover,.stat:hover{transform:translateY(-4px);box-shadow:0 18px 38px #17483d1f}
+.card{position:relative;overflow:hidden}.card:before{content:"";position:absolute;top:0;right:0;left:0;height:3px;background:var(--grad);opacity:.7}
+.stat .sico,.cardicon{background:linear-gradient(145deg,var(--mint),#fff0)!important;box-shadow:inset 0 0 0 1px var(--line)}
+.navitem{border-radius:14px!important;transition:.2s}.navitem.active{background:var(--grad)!important;color:#fff!important;box-shadow:0 8px 18px #17483d2e}
+[data-theme=dark] .navitem.active{color:#06251b!important}
+.welcome{background:linear-gradient(120deg,#0f3a30,#2a7a5d,#17483d);background-size:200% 200%;animation:mv 12s ease infinite;border-radius:28px!important}
+@keyframes mv{50%{background-position:100% 50%}}
+.welcome .art{animation:flt 4s ease-in-out infinite;filter:drop-shadow(0 12px 18px #0004)}
+@keyframes flt{50%{transform:translateY(-10px) rotate(4deg)}}
+.view.active{animation:up .45s ease both}@keyframes up{from{opacity:0;transform:translateY(14px)}}
+.lettergrid>*{transition:.2s;border-radius:18px!important}.lettergrid>*:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 12px 24px #17483d26}
+.bigletter{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent!important}
+.field input,.field select,.field textarea,.search,.btn.ghost,.userchip,.option{background:var(--surf)!important;color:var(--ink)!important;border-color:var(--line)!important}
+[data-theme=dark] th{background:#143a30!important}
+.bottomnav{-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);background:var(--glass)!important;box-shadow:0 -8px 28px #0000001a}
+.progress span{background:linear-gradient(90deg,#4d9272,#e5b95f)!important;border-radius:9px}
+.toast,#toast{border-radius:30px!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.rk{display:flex;align-items:center;grid-gap:12px;gap:12px;padding:11px 8px;border-bottom:1px solid var(--line)}.rk:last-child{border:0}.rk b.n{width:34px;text-align:center;font-size:20px}.rk .nm{flex:1;font-weight:700}
+.ovl{position:fixed;top:0;right:0;bottom:0;left:0;background:#0009;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:80;display:grid;place-items:center;padding:14px}.ovl .box{background:var(--surf);color:var(--ink);border-radius:24px;padding:20px;width:100%;max-width:560px;width:min(560px,100%);max-height:90vh;overflow:auto;animation:up .3s both}
+.badges{display:flex;grid-gap:8px;gap:8px;flex-wrap:wrap;margin-top:10px}.bdg{background:var(--mint);border-radius:14px;padding:6px 12px;font-size:12px;font-weight:700}.bdg.off{opacity:.35;filter:grayscale(1)}
+.lvl{display:grid;grid-template-columns:auto 1fr;grid-gap:14px;gap:14px;align-items:center}.lvl .em{font-size:44px}
+@media(max-width:650px){.card,.panel{border-radius:18px!important}.top{height:62px}.welcome{padding:22px!important}.btn{min-height:44px}}
+@media print{body *{visibility:hidden}}
+</style>
+<style id="fx">
+.btn,.navitem,.option,.sound{position:relative;overflow:hidden}
+.rip{position:absolute;border-radius:50%;background:currentColor;opacity:.25;transform:scale(0);animation:rp .6s ease-out;pointer-events:none}@keyframes rp{to{transform:scale(1);opacity:0}}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.96)}}
+#splash{position:fixed;top:0;right:0;bottom:0;left:0;z-index:300;background:linear-gradient(135deg,#0f3a30,#2a7a5d);display:grid;place-content:center;justify-items:center;grid-gap:14px;gap:14px;color:#fff;transition:opacity .5s,transform .5s}#splash.out{opacity:0;transform:scale(1.08);pointer-events:none}
+#splash .sl{width:90px;height:90px;border-radius:28px;background:#ffffff22;display:grid;place-items:center;font-size:52px;animation:pulse 1s ease-in-out infinite;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}@keyframes pulse{50%{transform:scale(1.12);box-shadow:0 0 0 18px #ffffff12}}
+#splash .sb{width:140px;height:5px;background:#ffffff30;border-radius:9px;overflow:hidden}#splash .sb i{display:block;height:100%;width:40%;background:#e5b95f;animation:ld 1s infinite}@keyframes ld{from{margin-right:-40%}to{margin-right:100%}}
+.loginbox{position:relative;z-index:1}.dl{position:absolute;font-weight:800;color:#17483d;opacity:.09;pointer-events:none;animation:dr linear infinite}@keyframes dr{from{transform:translateY(0) rotate(0)}50%{transform:translateY(-40px) rotate(12deg)}to{transform:translateY(0) rotate(0)}}
+#mas{position:fixed;left:12px;bottom:92px;z-index:60}@media(min-width:900px){#mas{bottom:22px}}
+#mo{font-size:44px;background:var(--surf);border:2px solid var(--line);border-radius:50%;width:66px;height:66px;box-shadow:0 10px 24px #17483d33;cursor:pointer;animation:flt 3.5s ease-in-out infinite}
+#mb{position:absolute;bottom:76px;left:0;width:230px;background:var(--surf);color:var(--ink);border:2px solid var(--leaf);border-radius:18px 18px 18px 4px;padding:10px 12px;font-size:13px;line-height:1.7;box-shadow:var(--shadow);opacity:0;transform:translateY(10px) scale(.9);transition:.3s;pointer-events:none}#mb.on{opacity:1;transform:none}
+.dly{display:flex;grid-gap:14px;gap:14px;align-items:center;margin-bottom:14px;background:linear-gradient(120deg,#fff6df,var(--surf))!important}[data-theme=dark] .dly{background:linear-gradient(120deg,#2b3a1c,var(--surf))!important}
+.dly .bl{width:64px;height:64px;border-radius:20px;background:var(--grad);color:#fff;display:grid;place-items:center;font-size:38px;animation:flt 3s ease-in-out infinite;flex-shrink:0}
+.trace{background:var(--surf);border:2px dashed var(--leaf);border-radius:20px;max-width:340px;margin:auto;touch-action:none}.trace canvas{width:100%;display:block;touch-action:none;border-radius:18px;cursor:crosshair}
+.mg{display:grid;grid-template-columns:repeat(4,1fr);grid-gap:10px;gap:10px;max-width:460px;margin:auto}
+.mc{aspect-ratio:1;border:0;background:none;perspective:600px;padding:0;position:relative;cursor:pointer}
+.mc .mf,.mc .mk{position:absolute;top:0;right:0;bottom:0;left:0;display:grid;place-items:center;border-radius:16px;backface-visibility:hidden;-webkit-backface-visibility:hidden;transition:transform .45s;font-size:34px}
+.mc .mf{background:var(--grad);color:#fff;font-weight:800}.mc .mk{background:var(--surf);border:2px solid var(--line);transform:rotateY(180deg)}.mc .mk.l{font-weight:800;color:var(--pine)}
+.mc.on .mf,.mc.done .mf{transform:rotateY(180deg)}.mc.on .mk,.mc.done .mk{transform:rotateY(0)}.mc.done .mk{border-color:var(--leaf);background:var(--mint)}.mc.done{animation:pop .5s}
+.hbtn{padding:7px 10px!important}
+@media(prefers-reduced-motion:reduce){#splash{display:none}}
+</style>
+<style id="school">
+.bt{display:flex;flex-direction:column;line-height:1.25}.bs{font-size:11px;font-weight:600;color:var(--leaf);letter-spacing:.3px}
+.schoolbadge{display:inline-block;background:linear-gradient(135deg,#fff5dd,#ffe9b0);color:#6b4d12;border:1px solid #f0d58a;border-radius:30px;padding:5px 16px;font-weight:800;font-size:13px;margin:-4px 0 10px;box-shadow:0 4px 12px #e5b95f33}
+[data-theme=dark] .schoolbadge{background:#3a2f12;color:#f3d58e;border-color:#6b5420}
+.schoolbadge{margin:8px 0 12px!important}.bt{white-space:nowrap}@media(max-width:480px){.bs{font-size:10px}.brand{font-size:13.5px!important;grid-gap:7px!important;gap:7px!important}.brandmark{width:36px!important;height:36px!important;font-size:19px!important}.topright{grid-gap:5px!important;gap:5px!important}.hbtn{padding:6px 8px!important}#topAction{white-space:nowrap;padding:7px 9px!important;font-size:11px!important}}
+</style>
+<style id="hwcss">
+.hw{border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:12px;background:var(--surf)}.hw.late{border-color:#e5484d66}.hw.ok{background:linear-gradient(120deg,var(--mint),var(--surf))}
+.hw h3{margin:0 0 4px;font-size:16px}.hw textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:10px;background:var(--surf);color:var(--ink);margin:8px 0;min-height:84px;font:inherit}
+.hw details{margin-top:8px}.hw summary{cursor:pointer;font-weight:700;color:var(--pine)}
+.nb{background:#e5484d;color:#fff;border-radius:99px;font-size:10px;min-width:18px;height:18px;display:inline-grid;place-items:center;padding:0 5px;margin-inline-start:auto;font-style:normal;font-weight:800;animation:pulse2 1.6s infinite}@keyframes pulse2{50%{transform:scale(1.15)}}
+.bottomnav button{position:relative}.bottomnav .nb{position:absolute;top:0;left:50%;margin:0}
+.sub{display:flex;grid-gap:10px;gap:10px;align-items:center;padding:9px 4px;border-bottom:1px solid var(--line);flex-wrap:wrap}.sub:last-child{border:0}.sub .f{flex:1;min-width:150px}
+</style>
+<style id="compat">#splash{animation:spOut .5s ease 3s forwards}@keyframes spOut{to{opacity:0;visibility:hidden;pointer-events:none}}.mc{min-height:68px}@supports not (aspect-ratio:1){.mc{height:78px}}</style>
+<style id="legacy">.no-fg .brand>*{margin-left:10px}.no-fg .topright>*{margin-left:10px}.no-fg .navitem>*{margin-left:11px}.no-fg .welcome>*{margin-left:20px}.no-fg .stat>*{margin-left:11px}.no-fg .sectionhead>*{margin-left:12px}.no-fg .pagehead>*{margin-left:12px}.no-fg .toolbar>*{margin-left:9px;margin-bottom:9px}.no-fg .soundrow>*{margin-left:9px;margin-bottom:9px}.no-fg .tabs>*{margin-left:7px}.no-fg .lesson-sheet-head>*{margin-left:9px;margin-bottom:9px}.no-fg .lesson-audio>*{margin-left:14px;margin-bottom:14px}.no-fg .lesson-actions>*{margin-left:10px;margin-bottom:10px}.no-fg .rk>*{margin-left:12px}.no-fg .badges>*{margin-left:8px;margin-bottom:8px}.no-fg .dly>*{margin-left:14px}.no-fg .sub>*{margin-left:10px;margin-bottom:10px}
+html{-webkit-text-size-adjust:100%}button,.btn,.navitem,a{touch-action:manipulation}
+.tablewrap,.ovl .box,.modal,.view,#app,main{-webkit-overflow-scrolling:touch}
+button,input,select,textarea{-webkit-appearance:none;appearance:none;border-radius:inherit}
+@media(max-width:820px){input,select,textarea{font-size:16px!important}}
+.no-fg .toolbar>*,.no-fg .row>*{margin-bottom:6px}
+</style>
+</head>
+<body><div id="splash"><div class="sl">أ</div><small style="opacity:.8;letter-spacing:1px">مدرسة بواكير 🌱</small><b style="font-size:22px">أكاديمية لغتي الذكية</b><div class="sb"><i></i></div></div><script id="nofg">
+(function(){try{var t=document.createElement('div');t.style.cssText='display:flex;flex-direction:column;row-gap:1px';t.appendChild(document.createElement('div'));t.appendChild(document.createElement('div'));document.body.appendChild(t);var ok=t.scrollHeight===1;document.body.removeChild(t);if(ok)return}catch(e){}
+document.documentElement.className+=' no-fg';var q=0;
+function fix(){q=0;var els=document.querySelectorAll('[style*="gap"]');for(var i=0;i<els.length;i++){var el=els[i],m=/gap:\s*([\d.]+)px/.exec(el.getAttribute('style')||'');if(!m)continue;var wrap=/flex-wrap:\s*wrap/.test(el.getAttribute('style'))||el.className.indexOf('toolbar')>-1,col=/flex-direction:\s*column/.test(el.getAttribute('style'));for(var j=0;j<el.children.length;j++){var c=el.children[j];if(col)c.style.marginBottom=m[1]+'px';else{c.style.marginLeft=m[1]+'px';if(wrap)c.style.marginBottom=m[1]+'px'}}}}
+function sch(){if(!q)q=setTimeout(fix,60)}fix();if(window.MutationObserver)new MutationObserver(sch).observe(document.body,{childList:true,subtree:true})})();
+</script><script>"use strict";
+(function () { function h() { var s = document.getElementById("splash"); if (s) {
+    s.className += " out";
+    setTimeout(function () { if (s && s.parentNode)
+        s.parentNode.removeChild(s); }, 600);
+} } setTimeout(h, 1500); window.addEventListener("error", h); window.addEventListener("load", function () { setTimeout(h, 800); }); })();
+</script>
+<div class="app">
+<header class="top">
+ <div class="brand"><div class="brandmark">أ</div><span class="bt">أكاديمية لغتي الذكية<small class="bs">مدرسة بواكير</small></span></div>
+ <div class="topright"><span id="topUser" class="userchip">زائر</span><button id="topAction" class="btn primary small" onclick="goLogin()">تسجيل الدخول</button></div>
+</header>
+<div id="loginScreen" class="loginpage">
+ <div class="loginbox">
+  <div class="loginmark">🌿</div><div class="schoolbadge">🏫 مدرسة بواكير</div><h1>أهلاً بك في أكاديمية لغتي</h1>
+  <p>بوابتك الآمنة للتعلم والمتابعة. أدخلي الاسم ورمز الدخول الذي زودتك به إدارة المدرسة.</p>
+  <div class="field"><label>الاسم المسجل</label><input id="loginName" autocomplete="username" placeholder="اكتبي الاسم كما أضافته المديرة"></div>
+  <div class="field"><label>رمز الدخول</label><input id="loginCode" type="password" autocomplete="current-password" placeholder="رمز الدخول الخاص بك"></div>
+  <button class="btn primary" style="width:100%;margin-top:8px" onclick="login()">دخول إلى حسابي ←</button>
+  <div class="notice" style="margin-top:15px">للتجربة الأولى: ادخلي باسم <b>مديرة المنصة</b> ورمز الدخول <b>2468</b>. بعد الدخول يمكنك تغيير الرمز من إعدادات الحساب وإضافة بقية المستخدمين.</div>
+  <p style="text-align:center;margin-top:16px">برمجة وتطوير <b style="color:var(--pine)">عبدالرحمن الجبرني</b> · 0573956195</p>
+ </div>
+</div>
+<div id="workspace" style="display:none">
+ <div class="layout">
+  <aside class="side">
+   <div class="side-label">القائمة الرئيسية</div>
+   <div id="sideNav"></div>
+   <div class="side-label" style="margin-top:12px">الحساب</div>
+   <button class="navitem" onclick="logout()"><span class="ico">↪</span>تسجيل الخروج</button>
+  </aside>
+  <main class="main">
+   <section class="view active" id="v-home">
+    <div class="welcome"><div><div class="eyebrow">🏫 مدرسة بواكير · نتعلم بحب ونكبر بالمعرفة</div><h1 id="welcomeTitle">مرحباً بك في عالم لغتي</h1><p id="welcomeText">مساحة تعليمية آمنة لاكتشاف جمال اللغة العربية، حرفاً بعد حرف.</p><div style="margin-top:17px"><button class="btn gold" onclick="navigate('letters')">ابدئي رحلة الحروف ←</button></div></div><div class="art">📚</div></div>
+    <div class="stats" id="homeStats"></div>
+    <div class="sectionhead"><div><h2>مسارات التعلم</h2><p>محتوى منظم من التأسيس إلى الإتقان</p></div></div>
+    <div class="cards">
+     <div class="card"><div class="cardicon">🔤</div><h3>الحروف وأصواتها</h3><p>شكل الحرف واسمه وصوته وأمثلة مصورة.</p><button class="btn soft small" style="margin-top:12px" onclick="navigate('letters')">ابدئي الآن</button></div>
+     <div class="card"><div class="cardicon">🗣️</div><h3>الحركات والمقاطع</h3><p>الفتحة والضمة والكسرة والسكون والتنوين.</p><button class="btn soft small" style="margin-top:12px" onclick="navigate('sounds')">تدربي الآن</button></div>
+     <div class="card"><div class="cardicon">📖</div><h3>القراءة والإملاء</h3><p>كلمات وجمل قصيرة وقواعد إملائية أساسية.</p><button class="btn soft small" style="margin-top:12px" onclick="navigate('reading')">استكشفي</button></div>
+     <div class="card"><div class="cardicon">📝</div><h3>الاختبارات والواجبات</h3><p>تدريبات قصيرة ونتائج محفوظة في حسابك.</p><button class="btn soft small" style="margin-top:12px" onclick="navigate('quiz')">اختبري نفسك</button></div>
+    </div>
+    <div class="sectionhead"><div><h2>آخر التحديثات</h2><p>المهام والأنشطة المرتبطة بحسابك</p></div></div><div id="homeNotice" class="panel"></div>
+   </section>
+   <section class="view" id="v-letters">
+    <div class="pagehead"><div><h1>حديقة الحروف العربية</h1><p>اختاري حرفاً لتتعرفي على اسمه وصوته وأشكاله وكلمات تبدأ به.</p></div><span class="tag">28 حرفاً</span></div>
+    <div class="panel"><div class="sectionhead" style="margin-top:0"><div><h2>اختاري حرفك</h2><p>اضغطي على أي بطاقة لفتح درس الحرف</p></div></div><div id="letterGrid" class="lettergrid"></div></div>
+    <div id="letterDetail" class="panel" style="margin-top:14px"></div>
+   </section>
+   <section class="view" id="v-sounds">
+    <div class="pagehead"><div><h1>مختبر الأصوات والحركات</h1><p>استمعي للحركة، شاهدي المثال، ثم جربي القراءة بنفسك.</p></div></div>
+    <div class="tabs" id="soundTabs"></div><div class="panel" id="soundContent"></div>
+   </section>
+   <section class="view" id="v-reading">
+    <div class="pagehead"><div><h1>القراءة والإملاء</h1><p>تدريبات تأسيسية متدرجة في الكلمات والجمل والقواعد.</p></div></div>
+    <div class="cards" id="readingCards"></div>
+   </section>
+   <section class="view" id="v-lessonDetail">
+    <div class="pagehead lesson-top"><div><button class="btn ghost small" onclick="backToReading()">← العودة إلى الدروس</button><div class="lesson-kicker">مدرسة بواكير · مكتبة الدروس</div><h1 id="lessonPageTitle">عنوان الدرس</h1><p id="lessonPageDesc">تعلمي خطوة بخطوة</p></div><div class="lesson-mark">📖</div></div>
+    <div class="lesson-sheet"><div class="lesson-sheet-head"><span class="tag">درس تعليمي</span><span class="tag gold">تعلمي · استمعي · طبّقي</span></div>
+     <div id="lessonPageBody" class="lesson-body"></div>
+     <div class="lesson-audio"><div><b>🎧 استمعي إلى الدرس</b><p>استمعي للشرح ثم أعيدي قراءته بصوتك.</p></div><button class="btn soft" onclick="listenCurrentLesson()">🔊 تشغيل الشرح</button></div>
+     <div id="lessonAudioHint" class="lesson-audio-hint" hidden></div>
+     <div class="lesson-actions"><button class="btn primary" onclick="finishCurrentLesson()">✓ أكملت الدرس</button><button class="btn ghost" onclick="backToReading()">العودة إلى قائمة الدروس</button></div>
+    </div>
+   </section>
+   <section class="view" id="v-quiz">
+    <div class="pagehead"><div><h1>اختبار لغتي</h1><p>أسئلة قصيرة مع تصحيح مباشر وتفسير الإجابة.</p></div><span class="tag gold">نقاط ومكافآت</span></div>
+    <div class="panel" id="quizBox"></div>
+   </section>
+   <section class="view" id="v-assignments">
+    <div class="pagehead"><div><h1>الواجبات المدرسية</h1><p>تابعي الواجبات المسندة إليك وسلّميها بعد الإنجاز.</p></div></div><div id="assignmentList" class="panel"></div>
+   </section>
+   <section class="view" id="v-teacherLessons">
+    <div class="pagehead"><div><h1>إضافة الدروس اليومية</h1><p>أضيفي شرحاً أو تدريباً جديداً ليساعد الطالبة على تحسين مستواها.</p></div></div>
+    <div class="panel">
+     <div class="field"><label>عنوان الدرس</label><input id="lessonTitle" placeholder="مثال: التمييز بين الباء والتاء"></div>
+     <div class="field"><label>شرح الدرس ومحتواه</label><textarea id="lessonText" rows="4" placeholder="اكتبي الشرح والأمثلة والتدريب المطلوب..."></textarea></div>
+     <div class="field"><label>الطالبة المستهدفة</label><select id="lessonStudent"><option value="all">جميع الطالبات</option></select></div>
+     <button class="btn primary" onclick="createTeacherLesson()">＋ نشر الدرس</button>
+    </div>
+    <div class="sectionhead"><div><h2>الدروس المنشورة</h2><p>يمكن للطالبات فتح الدرس والاستماع إلى شرحه.</p></div></div>
+    <div id="teacherLessonList" class="cards"></div>
+   </section>
+   <section class="view" id="v-users">
+    <div class="pagehead"><div><h1>إدارة المستخدمين</h1><p>إنشاء حسابات الطالبات والمعلمات وأولياء الأمور وإدارة رموز الدخول.</p></div><button class="btn primary" onclick="openUserModal()">＋ إضافة مستخدم</button></div>
+    <div class="stats" id="userStats"></div>
+    <div class="panel"><div class="toolbar" style="margin-bottom:13px"><input id="userSearch" class="search" placeholder="ابحثي بالاسم..." oninput="renderUsers()"><select id="userFilter" onchange="renderUsers()" style="border:1px solid var(--line);padding:9px;border-radius:10px"><option value="">كل الأدوار</option><option>طالبة</option><option>ولي أمر</option><option>معلمة</option><option>مديرة</option></select></div><div class="tablewrap"><table><thead><tr><th>الاسم</th><th>نوع الحساب</th><th>الصف / الفصل</th><th>رمز الدخول</th><th>الحالة</th><th>الإجراءات</th></tr></thead><tbody id="usersRows"></tbody></table></div></div>
+   </section>
+   <section class="view" id="v-classes">
+    <div class="pagehead"><div><h1>الفصول الدراسية</h1><p>إضافة الفصول وربط الطالبات بها.</p></div><button class="btn primary" onclick="addClass()">＋ فصل جديد</button></div><div class="panel"><div id="classList"></div></div>
+   </section>
+   <section class="view" id="v-reports">
+    <div class="pagehead"><div><h1>التقارير والمتابعة</h1><p>ملخص بيانات الحسابات والأنشطة المسجلة على هذا الجهاز.</p></div><button class="btn ghost" onclick="exportData()">تصدير البيانات CSV</button></div><div id="reportStats" class="stats"></div><div class="panel"><h3>ملخص تقدم الطالبات</h3><div class="tablewrap"><table><thead><tr><th>الطالبة</th><th>الصف</th><th>النقاط</th><th>الأنشطة</th></tr></thead><tbody id="reportRows"></tbody></table></div></div>
+   </section>
+   <section class="view" id="v-parent">
+    <div class="pagehead"><div><h1>متابعة ولي الأمر</h1><p>اطلع على إنجازات الطالبة المرتبطة بحسابك.</p></div></div><div id="parentPanel" class="panel"></div>
+   </section>
+   <section class="view" id="v-settings">
+    <div class="pagehead"><div><h1>إعدادات الحساب</h1><p>تحديث بيانات الحساب ورمز الدخول.</p></div></div><div class="panel" style="max-width:600px"><div class="field"><label>الاسم</label><input id="settingName"></div><div class="field"><label>رمز الدخول الحالي</label><input id="settingOld" type="password"></div><div class="field"><label>رمز الدخول الجديد</label><input id="settingNew" type="password"></div><button class="btn primary" onclick="saveSettings()">حفظ التغييرات</button></div>
+   </section>
+  </main>
+ </div>
+ <nav class="bottomnav" id="bottomNav"></nav>
+ <div class="footer"><div style="margin-bottom:6px;font-weight:700">🏫 مدرسة بواكير — أكاديمية لغتي الذكية</div>برمجة وتطوير <b>عبدالرحمن الجبرني</b> · 0573956195</div>
+</div>
+</div>
+<div class="modalbg" id="userModal"><div class="modal"><div class="modalhead"><h2 id="userModalTitle">إضافة مستخدم جديد</h2><button class="xbtn" onclick="closeModal()">✕</button></div>
+ <input type="hidden" id="editId">
+ <div class="formgrid"><div class="field"><label>اسم المستخدم الكامل</label><input id="newName" placeholder="مثال: سارة محمد"></div><div class="field"><label>نوع الحساب</label><select id="newRole" onchange="roleFields()"><option>طالبة</option><option>ولي أمر</option><option>معلمة</option><option>مديرة</option></select></div></div>
+ <div class="formgrid" id="studentFields"><div class="field"><label>الصف الدراسي</label><select id="newGrade"><option>الأول الابتدائي</option><option>الثاني الابتدائي</option><option>الثالث الابتدائي</option><option>الرابع الابتدائي</option><option>الخامس الابتدائي</option><option>السادس الابتدائي</option></select></div><div class="field"><label>الفصل</label><select id="newClass"><option>1</option><option>2</option><option>3</option><option>4</option></select></div></div>
+ <div class="field" id="linkField"><label>ربط ولي الأمر بالطالبة (لحساب ولي الأمر)</label><select id="linkedStudent"><option value="">اختاري الطالبة</option></select></div>
+ <div class="field"><label>رمز الدخول الذي ستسلمينه للمستخدم</label><input id="newCode" placeholder="مثال: SAR-2048"></div>
+ <div class="notice">سيتم حفظ الحساب على هذا المتصفح فقط في هذه النسخة. اختاري رمزاً غير سهل التخمين، ولا تستخدمي بيانات حقيقية حساسة أثناء التجربة.</div>
+ <div style="display:flex;gap:9px;margin-top:16px"><button class="btn primary" style="flex:1" onclick="saveUser()">حفظ الحساب</button><button class="btn ghost" onclick="closeModal()">إلغاء</button></div>
+</div></div>
+<div class="toast" id="toast"></div>
+<script>"use strict";
+var __assign = (this && this.__assign) || function () {
+    __assign = Object.assign || function(t) {
+        for (var s, i = 1, n = arguments.length; i < n; i++) {
+            s = arguments[i];
+            for (var p in s) if (Object.prototype.hasOwnProperty.call(s, p))
+                t[p] = s[p];
+        }
+        return t;
+    };
+    return __assign.apply(this, arguments);
+};
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+var KEY = 'lughti_academy_v2';
+var letters = [
+    ['ا', 'ألف', 'أسد'], ['ب', 'باء', 'بطة'], ['ت', 'تاء', 'تفاحة'], ['ث', 'ثاء', 'ثعلب'], ['ج', 'جيم', 'جمل'], ['ح', 'حاء', 'حصان'], ['خ', 'خاء', 'خروف'], ['د', 'دال', 'دب'], ['ذ', 'ذال', 'ذرة'], ['ر', 'راء', 'رمان'], ['ز', 'زاي', 'زهرة'], ['س', 'سين', 'سمكة'], ['ش', 'شين', 'شمس'], ['ص', 'صاد', 'صقر'], ['ض', 'ضاد', 'ضفدع'], ['ط', 'طاء', 'طائرة'], ['ظ', 'ظاء', 'ظرف'], ['ع', 'عين', 'عنب'], ['غ', 'غين', 'غزال'], ['ف', 'فاء', 'فراشة'], ['ق', 'قاف', 'قمر'], ['ك', 'كاف', 'كتاب'], ['ل', 'لام', 'ليمون'], ['م', 'ميم', 'موز'], ['ن', 'نون', 'نحلة'], ['ه', 'هاء', 'هلال'], ['و', 'واو', 'وردة'], ['ي', 'ياء', 'يد']
+];
+var soundSets = [
+    { name: 'الفتحة', mark: 'َ', desc: 'نفتح الفم قليلاً عند نطق الحرف.', items: ['بَ', 'تَ', 'مَ', 'سَ'], words: ['بَطَّة', 'قَلَم', 'سَمَك'] },
+    { name: 'الضمة', mark: 'ُ', desc: 'نضم الشفتين قليلاً عند نطق الحرف.', items: ['بُ', 'تُ', 'مُ', 'سُ'], words: ['كُرَة', 'سُوق', 'رُسُم'] },
+    { name: 'الكسرة', mark: 'ِ', desc: 'نخفض الفك ونميل بالصوت إلى الكسرة.', items: ['بِ', 'تِ', 'مِ', 'سِ'], words: ['بِنْت', 'مِفْتاح', 'كِتاب'] },
+    { name: 'السكون', mark: 'ْ', desc: 'الحرف الساكن لا يحمل حركة، ونصله بما قبله.', items: ['أَبْ', 'أَتْ', 'أَمْ', 'أَسْ'], words: ['شَمْس', 'بَحْر', 'نَهْر'] },
+    { name: 'التنوين', mark: 'ٌ ً ٍ', desc: 'نون ساكنة زائدة نسمعها في آخر الاسم ولا نكتبها نوناً.', items: ['بٌ', 'بً', 'بٍ', 'قَلَمٌ'], words: ['كِتابٌ', 'قَلَمًا', 'بابٍ'] },
+    { name: 'المدود', mark: 'ا و ي', desc: 'نطيل الصوت بحرف المد المناسب.', items: ['بَا', 'بُو', 'بِي', 'سَا'], words: ['بَاب', 'نُور', 'فِيل'] }
+];
+var readingLessons = [
+    { title: 'المقاطع الصوتية', icon: '🔡', desc: 'دمج الحرف مع الحركة لتكوين مقطع مثل بَ، بِ، بُ.', text: 'اقرئي المقاطع بصوت واضح: بَ ـ بِ ـ بُ، ثم تَ ـ تِ ـ تُ. حاولي دمج المقاطع لتكوين كلمات قصيرة.' },
+    { title: 'اللام الشمسية والقمرية', icon: '☀️', desc: 'التمييز بين اللام التي تُكتب ولا تُنطق واللام التي تُنطق.', text: 'اللام الشمسية مثل الشَّمس؛ لا ننطق اللام. واللام القمرية مثل الْقمر؛ ننطق اللام بوضوح.' },
+    { title: 'التاء المفتوحة والمربوطة', icon: '✍️', desc: 'التفريق بين ت و ة في آخر الكلمة.', text: 'التاء المفتوحة مثل بيت، والتاء المربوطة مثل مدرسة. انتبهي لصوت الحرف عند وصل الكلمة بما بعدها.' },
+    { title: 'أنواع الكلمة', icon: '🧩', desc: 'الاسم والفعل والحرف بأمثلة بسيطة.', text: 'الاسم: مدرسة. الفعل: يكتب. الحرف: في. تتكون الجملة من كلمات تؤدي معاً معنى مفيداً.' },
+    { title: 'علامات الترقيم', icon: '❔', desc: 'النقطة والفاصلة وعلامة الاستفهام والتعجب.', text: 'النقطة تنهي الجملة. الفاصلة تفصل بين أجزاء الكلام. علامة الاستفهام للسؤال، والتعجب للتعجب.' },
+    { title: 'قراءة جمل قصيرة', icon: '📖', desc: 'قراءة جمل بسيطة وفهم معناها.', text: 'ذهبَ سامرٌ إلى المدرسةِ. قرأتْ سارةُ قصةً جميلةً. اقرئي الجملة ثم حددي من قام بالفعل.' }
+];
+var db, session = null, quizIndex = 0, quizScore = 0, quizAnswered = false, soundIndex = 0, selectedLetter = 0;
+var quizQuestions = [
+    { q: 'أي كلمة تبدأ بحرف الباء؟', opts: ['تفاحة', 'بطة', 'جمل'], correct: 1, why: 'كلمة بطة تبدأ بحرف الباء.' },
+    { q: 'ما الحركة على الباء في كلمة بِنت؟', opts: ['الفتحة', 'الضمة', 'الكسرة'], correct: 2, why: 'في كلمة بِنت نسمع الكسرة تحت الباء.' },
+    { q: 'أي كلمة فيها مد بالألف؟', opts: ['باب', 'قلم', 'ولد'], correct: 0, why: 'الألف في كلمة باب حرف مد.' },
+    { q: 'أي كلمة تنتهي بتاء مربوطة؟', opts: ['بيت', 'مدرسة', 'بنت'], correct: 1, why: 'كلمة مدرسة تنتهي بالتاء المربوطة.' },
+    { q: 'ما علامة الترقيم المناسبة للسؤال؟', opts: ['.', '!', '؟'], correct: 2, why: 'نضع علامة الاستفهام في نهاية السؤال.' }
+];
+function seed() { var x = JSON.parse(localStorage.getItem(KEY) || 'null'); if (x)
+    return x; return { users: [{ id: 'u-admin', name: 'مديرة المنصة', role: 'مديرة', code: '2468', active: true, grade: '', classNo: '', linkedStudent: '' }], classes: ['الأول الابتدائي - 1', 'الثاني الابتدائي - 1', 'الثالث الابتدائي - 1'], assignments: [], activity: [], scores: {} }; }
+db = seed();
+db.lessons = db.lessons || [];
+db.assignments = db.assignments || [];
+db.activity = db.activity || [];
+function save() { localStorage.setItem(KEY, JSON.stringify(db)); }
+function uid() { return 'u' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); }
+function jsq(v) { return "'" + String(v !== null && v !== void 0 ? v : '').replace(/\\/g, '\\\\').replace(/'/g, "\\'").replace(/\r?\n/g, '\\n').replace(/</g, '\\u003c') + "'"; }
+function esc(s) { return String(s !== null && s !== void 0 ? s : '').replace(/[&<>"']/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]); }); }
+function toast(s) { var e = document.getElementById('toast'); e.textContent = s; e.style.display = 'block'; clearTimeout(window.tt); window.tt = setTimeout(function () { return e.style.display = 'none'; }, 2800); }
+function goLogin() { logout(); }
+function login() { var name = document.getElementById('loginName').value.trim(), code = document.getElementById('loginCode').value.trim(); var u = db.users.find(function (x) { return x.active !== false && x.name.toLowerCase() === name.toLowerCase() && x.code === code; }); if (!u) {
+    toast('الاسم أو رمز الدخول غير صحيح، تحققي من البيانات');
+    return;
+} session = u.id; showWorkspace(); }
+function logout() { session = null; document.getElementById('workspace').style.display = 'none'; document.getElementById('loginScreen').style.display = 'grid'; document.getElementById('topUser').textContent = 'زائر'; document.getElementById('topAction').style.display = 'inline-block'; }
+function me() { return db.users.find(function (u) { return u.id === session; }); }
+var navByRole = {
+    'مديرة': [['home', '⌂', 'الرئيسية'], ['users', '👥', 'إدارة المستخدمين'], ['classes', '🏫', 'الفصول الدراسية'], ['reports', '📊', 'التقارير'], ['assignments', '📝', 'الواجبات'], ['settings', '⚙', 'الإعدادات']],
+    'معلمة': [['home', '⌂', 'الرئيسية'], ['teacherLessons', '📚', 'إضافة الدروس'], ['assignments', '📝', 'الواجبات اليومية'], ['settings', '⚙', 'الإعدادات']],
+    'طالبة': [['home', '⌂', 'الرئيسية'], ['letters', '🔤', 'حديقة الحروف'], ['sounds', '🎵', 'الأصوات والحركات'], ['reading', '📖', 'القراءة والإملاء'], ['quiz', '✏️', 'اختباراتي'], ['assignments', '📝', 'واجباتي'], ['settings', '⚙', 'حسابي']],
+    'ولي أمر': [['home', '⌂', 'الرئيسية'], ['parent', '👨‍👩‍👧', 'متابعة ابنتي'], ['settings', '⚙', 'حسابي']]
+};
+function showWorkspace() { var u = me(); if (!u) {
+    logout();
+    return;
+} document.getElementById('loginScreen').style.display = 'none'; document.getElementById('workspace').style.display = 'block'; document.getElementById('topUser').textContent = u.name + ' · ' + u.role; document.getElementById('topAction').textContent = 'خروج'; document.getElementById('topAction').onclick = logout; buildNav(); renderHome(); renderUsers(); renderClasses(); renderAssignments(); renderReports(); renderParent(); navigate('home'); }
+function buildNav() { var items = navByRole[me().role] || navByRole['طالبة']; var html = items.map(function (_a, i) {
+    var _b = __read(_a, 3), id = _b[0], ico = _b[1], label = _b[2];
+    return "<button class=\"navitem ".concat(i === 0 ? 'active' : '', "\" data-go=\"").concat(id, "\" onclick=\"navigate('").concat(id, "')\"><span class=\"ico\">").concat(ico, "</span>").concat(label, "</button>");
+}).join(''); document.getElementById('sideNav').innerHTML = html; document.getElementById('bottomNav').innerHTML = items.slice(0, 5).map(function (_a, i) {
+    var _b = __read(_a, 3), id = _b[0], ico = _b[1], label = _b[2];
+    return "<button data-go=\"".concat(id, "\" class=\"").concat(i === 0 ? 'active' : '', "\" onclick=\"navigate('").concat(id, "')\"><span>").concat(ico, "</span>").concat(label, "</button>");
+}).join(''); }
+function navigate(id) { var _a; var role = (_a = me()) === null || _a === void 0 ? void 0 : _a.role, allowed = (navByRole[role] || []).some(function (x) { return x[0] === id; }); if (!allowed) {
+    toast('هذه الصفحة غير متاحة لهذا الحساب');
+    return;
+} if (id === 'settings' && me())
+    document.getElementById('settingName').value = me().name; document.querySelectorAll('.view').forEach(function (v) { return v.classList.remove('active'); }); var el = document.getElementById('v-' + id); if (!el) {
+    toast('هذه الصفحة غير متاحة لهذا الحساب');
+    return;
+} el.classList.add('active'); document.querySelectorAll('[data-go]').forEach(function (b) { return b.classList.toggle('active', b.dataset.go === id); }); if (id === 'users')
+    renderUsers(); if (id === 'classes')
+    renderClasses(); if (id === 'reports')
+    renderReports(); if (id === 'assignments')
+    renderAssignments(); if (id === 'teacherLessons')
+    renderTeacherLessons(); if (id === 'reading')
+    renderReading(); if (id === 'parent')
+    renderParent(); window.scrollTo({ top: 0, behavior: 'smooth' }); }
+function myActivities() { return db.activity.filter(function (a) { return a.userId === session; }); }
+function renderHome() {
+    var u = me(), student = u.role === 'طالبة', admin = u.role === 'مديرة', teacher = u.role === 'معلمة', parent = u.role === 'ولي أمر';
+    document.getElementById('welcomeTitle').textContent = 'مرحباً ' + u.name + ' 🌿';
+    document.getElementById('welcomeText').textContent = admin ? 'من هنا تديرين حسابات المدرسة والفصول والمحتوى التعليمي وتتابعين أداء الجميع.' : student ? 'رحلتك في تعلم اللغة العربية تبدأ بحرف واحد. اختاري درساً جديداً واكتشفي قدراتك.' : teacher ? 'من هنا أضيفي الدروس والواجبات اليومية، وساندي الطالبات في تطوير مهارات القراءة والكتابة.' : parent ? 'تابعي مستوى ابنتك الدراسي وما أنجزته من دروس وأنشطة وواجبات.' : 'مرحباً بك في منصتك التعليمية.';
+    var acts = myActivities(), points = acts.reduce(function (s, a) { return s + (a.points || 0); }, 0), child = parent ? db.users.find(function (x) { return x.id === u.linkedStudent; }) : null;
+    var stats = student ? [['⭐', points, 'نقاطي'], ['✓', acts.length, 'أنشطة مكتملة'], ['🔤', '28', 'حرفاً للتعلم'], ['📚', '6', 'مسارات تعليمية']] :
+        admin ? [['👥', db.users.length, 'إجمالي الحسابات'], ['🎓', db.users.filter(function (x) { return x.role === 'طالبة'; }).length, 'الطالبات'], ['👩‍🏫', db.users.filter(function (x) { return x.role === 'معلمة'; }).length, 'المعلمات'], ['📝', db.assignments.length, 'الواجبات']] :
+            teacher ? [['📚', (db.lessons || []).length, 'دروس منشورة'], ['📝', db.assignments.length, 'واجبات مسندة'], ['⭐', db.activity.length, 'أنشطة منجزة']] :
+                child ? (function () { var ca = db.activity.filter(function (a) { return a.userId === child.id; }); return [['⭐', ca.reduce(function (n, a) { return n + (a.points || 0); }, 0), 'نقاط ابنتي'], ['✓', ca.length, 'أنشطة منجزة'], ['📝', db.assignments.filter(function (a) { return a.studentId === child.id; }).length, 'واجبات ابنتي'], ['🎓', child.grade || '—', 'الصف الدراسي']]; })() : [['⭐', '—', 'مستوى ابنتي'], ['✓', 0, 'أنشطة منجزة']];
+    document.getElementById('homeStats').innerHTML = stats.map(function (x) { return "<div class=\"stat\"><div class=\"sico\">".concat(x[0], "</div><div><strong>").concat(x[1], "</strong><small>").concat(x[2], "</small></div></div>"); }).join('');
+    if (student)
+        document.getElementById('homeNotice').innerHTML = "<b>\uD83C\uDF1F \u0646\u0635\u064A\u062D\u0629 \u0627\u0644\u064A\u0648\u0645</b><p class=\"muted\">\u062A\u0639\u0644\u0645\u064A \u062D\u0631\u0641\u0627\u064B \u062C\u062F\u064A\u062F\u0627\u064B \u0643\u0644 \u064A\u0648\u0645\u060C \u0648\u0627\u0646\u0637\u0642\u064A\u0647 \u0645\u0639 \u0627\u0644\u062D\u0631\u0643\u0627\u062A \u0627\u0644\u062B\u0644\u0627\u062B\u060C \u062B\u0645 \u0627\u0628\u062D\u062B\u064A \u0639\u0646 \u0643\u0644\u0645\u0627\u062A \u062A\u0628\u062F\u0623 \u0628\u0647.</p>";
+    else if (parent) {
+        var ca = child ? db.activity.filter(function (a) { return a.userId === child.id; }) : [];
+        document.getElementById('homeNotice').innerHTML = child ? "<b>\u0645\u062A\u0627\u0628\u0639\u0629 ".concat(esc(child.name), "</b><p class=\"muted\">\u0622\u062E\u0631 \u0625\u0646\u062C\u0627\u0632: ").concat(ca.length ? esc(ca[ca.length - 1].name) : 'لم تسجل أنشطة بعد', ".</p><button class=\"btn soft small\" onclick=\"navigate('parent')\">\u0639\u0631\u0636 \u0645\u0633\u062A\u0648\u0649 \u0627\u0628\u0646\u062A\u064A \u0648\u0623\u0646\u0634\u0637\u062A\u0647\u0627</button>") : '<p class="muted">لم يتم ربط طالبة بهذا الحساب بعد. يرجى التواصل مع إدارة المدرسة.</p>';
+    }
+    else if (teacher)
+        document.getElementById('homeNotice').innerHTML = "<b>\uD83C\uDFAF \u0645\u0647\u0627\u0645 \u0627\u0644\u0645\u0639\u0644\u0645\u0629</b><p class=\"muted\">\u0623\u0636\u064A\u0641\u064A \u062F\u0631\u0633\u0627\u064B \u0642\u0635\u064A\u0631\u0627\u064B \u0643\u0644 \u064A\u0648\u0645\u060C \u062B\u0645 \u0623\u0639\u062F\u0651\u064A \u0648\u0627\u062C\u0628\u0627\u064B \u0645\u0646\u0627\u0633\u0628\u0627\u064B \u0644\u0645\u0647\u0627\u0631\u0629 \u0627\u0644\u062F\u0631\u0633. \u0633\u062A\u0638\u0647\u0631 \u0627\u0644\u062F\u0631\u0648\u0633 \u0648\u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A \u0644\u0644\u0637\u0627\u0644\u0628\u0629 \u0641\u064A \u062D\u0633\u0627\u0628\u0647\u0627.</p><button class=\"btn soft small\" onclick=\"navigate('teacherLessons')\">\u0625\u0636\u0627\u0641\u0629 \u062F\u0631\u0633 \u062C\u062F\u064A\u062F</button> <button class=\"btn primary small\" onclick=\"navigate('assignments')\">\u0625\u0639\u062F\u0627\u062F \u0648\u0627\u062C\u0628 \u064A\u0648\u0645\u064A</button>";
+    else
+        document.getElementById('homeNotice').innerHTML = "<b>\u0645\u0631\u062D\u0628\u0627\u064B \u0628\u0643 \u0641\u064A \u0644\u0648\u062D\u0629 \u0627\u0644\u0625\u062F\u0627\u0631\u0629</b><p class=\"muted\">\u064A\u0645\u0643\u0646\u0643 \u0625\u062F\u0627\u0631\u0629 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A \u0648\u0627\u0644\u0641\u0635\u0648\u0644 \u0648\u0645\u062A\u0627\u0628\u0639\u0629 \u0627\u0644\u062A\u0642\u0627\u0631\u064A\u0631 \u0648\u0625\u0633\u0646\u0627\u062F \u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A.</p>";
+}
+function renderLetters() { document.getElementById('letterGrid').innerHTML = letters.map(function (l, i) { return "<button class=\"letter ".concat(i === selectedLetter ? 'selected' : '', "\" onclick=\"selectLetter(").concat(i, ")\"><b>").concat(l[0], "</b><small>").concat(l[1], "</small></button>"); }).join(''); showLetterDetail(); }
+function selectLetter(i) { selectedLetter = i; renderLetters(); }
+function showLetterDetail() { var l = letters[selectedLetter], forms = letterForms(l[0]); document.getElementById('letterDetail').innerHTML = "<div class=\"lesson-detail\"><div class=\"bigletter\">".concat(l[0], "</div><div><span class=\"tag\">\u0627\u0644\u062D\u0631\u0641 ").concat(selectedLetter + 1, " \u0645\u0646 28</span><h2 style=\"margin:7px 0\">").concat(l[1], " (").concat(l[0], ")</h2><p class=\"muted\">\u0627\u0633\u0645\u0639\u064A \u0635\u0648\u062A \u0627\u0644\u062D\u0631\u0641\u060C \u062B\u0645 \u062A\u062F\u0631\u0628\u064A \u0639\u0644\u0649 \u0646\u0637\u0642\u0647 \u0645\u0639 \u0627\u0644\u062D\u0631\u0643\u0627\u062A\u060C \u0648\u062A\u0639\u0631\u0641\u064A \u0639\u0644\u0649 \u0643\u0644\u0645\u0629 \u062A\u0628\u062F\u0623 \u0628\u0647.</p><button class=\"btn primary small\" onclick=\"say('").concat(l[0], "')\">\uD83D\uDD0A \u0627\u0633\u062A\u0645\u0639\u064A \u0625\u0644\u0649 \u0627\u0633\u0645 \u0627\u0644\u062D\u0631\u0641</button> <button class=\"btn soft small\" onclick=\"completeActivity('\u062D\u0631\u0641 ").concat(l[1], "',2)\">\u0623\u0646\u0647\u064A\u062A \u0627\u0644\u062D\u0631\u0641 \u2713</button></div></div><div class=\"sectionhead\"><div><h2>\u0623\u0634\u0643\u0627\u0644 \u0627\u0644\u062D\u0631\u0641</h2><p>\u0642\u062F \u064A\u062A\u063A\u064A\u0631 \u0634\u0643\u0644 \u0627\u0644\u062D\u0631\u0641 \u062D\u0633\u0628 \u0645\u0648\u0642\u0639\u0647 \u0641\u064A \u0627\u0644\u0643\u0644\u0645\u0629</p></div></div><div class=\"soundrow\">").concat(forms.map(function (f, i) { return "<div class=\"sound\" style=\"min-width:72px;text-align:center\">".concat(f, "<small>").concat(['منفصل', 'أول الكلمة', 'وسط الكلمة', 'آخر الكلمة'][i], "</small></div>"); }).join(''), "</div><div class=\"sectionhead\"><div><h2>\u0627\u0644\u062D\u0631\u0641 \u0645\u0639 \u0627\u0644\u062D\u0631\u0643\u0627\u062A</h2><p>\u0631\u062F\u062F\u064A \u0627\u0644\u0635\u0648\u062A \u0645\u0639 \u0643\u0644 \u062D\u0631\u0643\u0629</p></div></div><div class=\"soundrow\">").concat(['َ', 'ُ', 'ِ', 'ْ'].map(function (m) { return "<button class=\"sound\" onclick=\"say('".concat(l[0] + m, "')\">").concat(l[0] + m, "<small>\u0627\u0633\u062A\u0645\u0639\u064A</small></button>"); }).join(''), "</div><div class=\"panel\" style=\"background:#f8fbf8;box-shadow:none\"><b>\u0645\u062B\u0627\u0644 \u0639\u0644\u0649 \u0627\u0644\u062D\u0631\u0641</b><div style=\"font-size:24px;color:var(--pine);margin:8px 0\">").concat(l[2], "</div><p class=\"muted\">\u0644\u0627\u062D\u0638\u064A \u0623\u0646 \u0643\u0644\u0645\u0629 \u00AB").concat(l[2], "\u00BB \u062A\u0628\u062F\u0623 \u0628\u062D\u0631\u0641 ").concat(l[1], ".</p><button class=\"btn soft small\" onclick=\"say('").concat(l[2], "')\">\uD83D\uDD0A \u0646\u0637\u0642 \u0627\u0644\u0645\u062B\u0627\u0644</button></div><div style=\"display:flex;justify-content:space-between;margin-top:14px\"><button class=\"btn ghost small\" onclick=\"selectLetter(Math.max(0,selectedLetter-1))\" ").concat(selectedLetter === 0 ? 'disabled' : '', ">\u0627\u0644\u062D\u0631\u0641 \u0627\u0644\u0633\u0627\u0628\u0642</button><button class=\"btn primary small\" onclick=\"selectLetter(Math.min(27,selectedLetter+1))\" ").concat(selectedLetter === 27 ? 'disabled' : '', ">\u0627\u0644\u062D\u0631\u0641 \u0627\u0644\u062A\u0627\u0644\u064A \u2190</button></div>"); }
+function letterForms(ch) { var m = { 'ا': ['ا', 'ا', 'ـا', 'ـا'], 'ب': ['ب', 'بـ', 'ـبـ', 'ـب'], 'ت': ['ت', 'تـ', 'ـتـ', 'ـت'], 'ث': ['ث', 'ثـ', 'ـثـ', 'ـث'], 'ج': ['ج', 'جـ', 'ـجـ', 'ـج'], 'ح': ['ح', 'حـ', 'ـحـ', 'ـح'], 'خ': ['خ', 'خـ', 'ـخـ', 'ـخ'], 'د': ['د', 'د', 'ـد', 'ـد'], 'ذ': ['ذ', 'ذ', 'ـذ', 'ـذ'], 'ر': ['ر', 'ر', 'ـر', 'ـر'], 'ز': ['ز', 'ز', 'ـز', 'ـز'], 'س': ['س', 'سـ', 'ـسـ', 'ـس'], 'ش': ['ش', 'شـ', 'ـشـ', 'ـش'], 'ص': ['ص', 'صـ', 'ـصـ', 'ـص'], 'ض': ['ض', 'ضـ', 'ـضـ', 'ـض'], 'ط': ['ط', 'طـ', 'ـطـ', 'ـط'], 'ظ': ['ظ', 'ظـ', 'ـظـ', 'ـظ'], 'ع': ['ع', 'عـ', 'ـعـ', 'ـع'], 'غ': ['غ', 'غـ', 'ـغـ', 'ـغ'], 'ف': ['ف', 'فـ', 'ـفـ', 'ـف'], 'ق': ['ق', 'قـ', 'ـقـ', 'ـق'], 'ك': ['ك', 'كـ', 'ـكـ', 'ـك'], 'ل': ['ل', 'لـ', 'ـلـ', 'ـل'], 'م': ['م', 'مـ', 'ـمـ', 'ـم'], 'ن': ['ن', 'نـ', 'ـنـ', 'ـن'], 'ه': ['ه', 'هـ', 'ـهـ', 'ـه'], 'و': ['و', 'و', 'ـو', 'ـو'], 'ي': ['ي', 'يـ', 'ـيـ', 'ـي'] }; return m[ch] || [ch, ch, ch, ch]; }
+function say(t) { if (!('speechSynthesis' in window) || !('SpeechSynthesisUtterance' in window)) {
+    var h = document.getElementById('lessonAudioHint');
+    if (h) {
+        h.hidden = false;
+        h.textContent = 'ميزة النطق غير متاحة في هذا المتصفح. افتحي الأكاديمية في Chrome وفعّلي خدمة تحويل النص إلى كلام في إعدادات الجهاز.';
+    }
+    return;
+} try {
+    speechSynthesis.cancel();
+    var u = new SpeechSynthesisUtterance(String(t));
+    u.lang = 'ar-SA';
+    u.rate = .82;
+    u.pitch = 1;
+    var vs = speechSynthesis.getVoices(), ar = vs.find(function (v) { return /^ar([-_]|$)/i.test(v.lang || ''); });
+    if (ar)
+        u.voice = ar;
+    u.onerror = function () { var h = document.getElementById('lessonAudioHint'); if (h) {
+        h.hidden = false;
+        h.textContent = 'لم يتمكن الجهاز من تشغيل الصوت. تحققي من تثبيت صوت عربي وتفعيل خدمة تحويل النص إلى كلام (TTS) في إعدادات الجهاز.';
+    } };
+    speechSynthesis.speak(u);
+}
+catch (e) {
+    var h = document.getElementById('lessonAudioHint');
+    if (h) {
+        h.hidden = false;
+        h.textContent = 'تعذر بدء النطق على هذا الجهاز. تحققي من إعدادات الصوت ثم أعيدي المحاولة.';
+    }
+} }
+function renderSounds() { document.getElementById('soundTabs').innerHTML = soundSets.map(function (s, i) { return "<button class=\"tab ".concat(i === soundIndex ? 'active' : '', "\" onclick=\"selectSound(").concat(i, ")\">").concat(s.name, "</button>"); }).join(''); var s = soundSets[soundIndex]; document.getElementById('soundContent').innerHTML = "<span class=\"tag\">".concat(s.name, "</span><h2 style=\"font-size:24px\">").concat(s.name, " ").concat(s.mark, "</h2><p class=\"muted\">").concat(s.desc, "</p><div class=\"sectionhead\"><div><h2>\u062A\u062F\u0631\u064A\u0628 \u0627\u0644\u0646\u0637\u0642</h2><p>\u0627\u0636\u063A\u0637\u064A \u0639\u0644\u0649 \u0627\u0644\u0645\u0642\u0637\u0639 \u0644\u0633\u0645\u0627\u0639 \u0635\u0648\u062A\u0647</p></div></div><div class=\"soundrow\">").concat(s.items.map(function (x) { return "<button class=\"sound\" onclick=\"say('".concat(x, "')\">").concat(x, "\u3000\uD83D\uDD0A</button>"); }).join(''), "</div><div class=\"sectionhead\"><div><h2>\u0623\u0645\u062B\u0644\u0629 \u0645\u0646 \u0627\u0644\u0643\u0644\u0645\u0627\u062A</h2></div></div><div class=\"soundrow\">").concat(s.words.map(function (x) { return "<button class=\"sound\" onclick=\"say('".concat(x, "')\">").concat(x, "\u3000\uD83D\uDD0A</button>"); }).join(''), "</div><div class=\"notice\">\u062A\u062F\u0631\u064A\u0628 \u0645\u0642\u062A\u0631\u062D: \u0627\u0646\u0637\u0642\u064A \u0643\u0644 \u0645\u0642\u0637\u0639 \u062B\u0644\u0627\u062B \u0645\u0631\u0627\u062A\u060C \u062B\u0645 \u0627\u0642\u0631\u0626\u064A \u0627\u0644\u0643\u0644\u0645\u0627\u062A \u0628\u0628\u0637\u0621\u060C \u0648\u0628\u0639\u062F\u0647\u0627 \u0623\u0639\u064A\u062F\u064A \u0642\u0631\u0627\u0621\u062A\u0647\u0627 \u0628\u0633\u0631\u0639\u0629 \u0637\u0628\u064A\u0639\u064A\u0629.</div><button class=\"btn primary small\" style=\"margin-top:12px\" onclick=\"completeActivity('\u062F\u0631\u0633 ").concat(s.name, "',4)\">\u0623\u0646\u0647\u064A\u062A \u0627\u0644\u062A\u062F\u0631\u064A\u0628 \u2713</button>"); }
+function selectSound(i) { soundIndex = i; renderSounds(); }
+function renderReading() { var custom = (db.lessons || []).filter(function (l) { var _a; return l.studentId === 'all' || l.studentId === session || (((_a = me()) === null || _a === void 0 ? void 0 : _a.role) === 'معلمة'); }); document.getElementById('readingCards').innerHTML = readingLessons.map(function (l, i) { return "<div class=\"card\"><div class=\"cardicon\">".concat(l.icon, "</div><h3>").concat(l.title, "</h3><p>").concat(l.desc, "</p><button class=\"btn soft small\" style=\"margin-top:12px\" onclick=\"openReading(").concat(i, ")\">\u0641\u062A\u062D \u0627\u0644\u062F\u0631\u0633</button> <button class=\"btn ghost small\" onclick=\"say(").concat(jsq(l.text), ")\">\uD83D\uDD0A \u0627\u0633\u062A\u0645\u0627\u0639</button></div>"); }).join('') + custom.map(function (l) { return "<div class=\"card\"><div class=\"cardicon\">\uD83D\uDCD8</div><h3>".concat(esc(l.title), "</h3><p>").concat(esc(l.text).slice(0, 140), "</p><button class=\"btn soft small\" onclick=\"openCustomLesson('").concat(l.id, "')\">\u0641\u062A\u062D \u0627\u0644\u062F\u0631\u0633</button> <button class=\"btn ghost small\" onclick=\"say(").concat(jsq(l.text), ")\">\uD83D\uDD0A \u0627\u0633\u062A\u0645\u0627\u0639</button></div>"); }).join(''); }
+var activeLesson = { title: '', text: '', points: 5 };
+function openReading(i) { var l = readingLessons[i]; showLessonPage(l.title, l.text, l.desc, 5); }
+function showLessonPage(title, textValue, desc, points) { activeLesson = { title: title, text: textValue, points: points || 5 }; document.querySelectorAll('.view').forEach(function (v) { return v.classList.remove('active'); }); document.getElementById('v-lessonDetail').classList.add('active'); document.querySelectorAll('[data-go]').forEach(function (b) { return b.classList.toggle('active', b.dataset.go === 'reading'); }); document.getElementById('lessonPageTitle').textContent = title; document.getElementById('lessonPageDesc').textContent = desc || 'درس تفاعلي من أكاديمية لغتي الذكية - مدرسة بواكير'; document.getElementById('lessonPageBody').innerHTML = String(textValue).split(/\\n+/).map(function (line, i) { return "<p class=\"".concat(i === 0 ? 'lesson-example' : '', "\">").concat(esc(line), "</p>"); }).join(''); document.getElementById('lessonAudioHint').hidden = true; window.scrollTo({ top: 0, behavior: 'smooth' }); }
+function backToReading() { navigate('reading'); }
+function listenCurrentLesson() { say(activeLesson.text); var h = document.getElementById('lessonAudioHint'); h.hidden = false; h.textContent = 'إذا لم تسمعي صوتاً، فقد لا يتوفر صوت عربي في جهازك. فعّلي خدمة تحويل النص إلى كلام (TTS) وثبّتي صوتاً عربياً من إعدادات الجهاز، ثم أعيدي المحاولة.'; }
+function finishCurrentLesson() { completeActivity(activeLesson.title, activeLesson.points); backToReading(); }
+function showModal(content) { var m = document.getElementById('genericModal'); if (!m) {
+    m = document.createElement('div');
+    m.id = 'genericModal';
+    m.className = 'modalbg';
+    document.body.appendChild(m);
+} m.innerHTML = "<div class=\"modal\">".concat(content, "</div>"); m.classList.add('show'); }
+function closeGeneric() { var _a; (_a = document.getElementById('genericModal')) === null || _a === void 0 ? void 0 : _a.classList.remove('show'); }
+function completeActivity(name, points) { if (!db.activity.some(function (a) { return a.userId === session && a.name === name; })) {
+    db.activity.push({ userId: session, name: name, points: points, at: new Date().toISOString() });
+    save();
+    renderHome();
+    toast('أحسنت! تم تسجيل إنجازك وإضافة ' + points + ' نقاط');
+}
+else
+    toast('هذا النشاط مسجل مسبقاً'); }
+function renderQuiz() { quizIndex = 0; quizScore = 0; quizAnswered = false; showQuestion(); }
+function showQuestion() { var q = quizQuestions[quizIndex]; document.getElementById('quizBox').innerHTML = "<div style=\"display:flex;justify-content:space-between\"><span class=\"tag\">\u0627\u0644\u0633\u0624\u0627\u0644 ".concat(quizIndex + 1, " \u0645\u0646 ").concat(quizQuestions.length, "</span><span class=\"tag gold\">\u0627\u0644\u0646\u0642\u0627\u0637 ").concat(quizScore, "</span></div><div class=\"progress\"><span style=\"width:").concat(quizIndex / quizQuestions.length * 100, "%\"></span></div><h2 style=\"font-size:20px;margin:22px 0\">").concat(q.q, "</h2><button class=\"btn ghost small\" onclick=\"say(").concat(jsq(q.q), ")\">\uD83D\uDD0A \u0627\u0633\u062A\u0645\u0639\u064A \u0644\u0644\u0633\u0624\u0627\u0644</button><div class=\"quizoptions\">").concat(q.opts.map(function (o, i) { return "<button class=\"option\" onclick=\"answerQuiz(".concat(i, ")\">").concat(o, "</button>"); }).join(''), "</div><div id=\"qFeedback\" class=\"feedback\"></div><div style=\"display:flex;justify-content:flex-end;margin-top:16px\"><button id=\"qNext\" class=\"btn primary\" disabled onclick=\"nextQuiz()\">\u0627\u0644\u062A\u0627\u0644\u064A \u2190</button></div>"); }
+function answerQuiz(i) { if (quizAnswered)
+    return; quizAnswered = true; var q = quizQuestions[quizIndex], ok = i === q.correct; document.querySelectorAll('.option')[q.correct].classList.add('correct'); if (!ok)
+    document.querySelectorAll('.option')[i].classList.add('wrong'); var f = document.getElementById('qFeedback'); f.className = 'feedback show ' + (ok ? 'ok' : 'no'); f.textContent = (ok ? 'إجابة صحيحة، أحسنتِ! ' : 'ليست الإجابة الصحيحة. ') + q.why; if (ok)
+    quizScore += 10; document.getElementById('qNext').disabled = false; }
+function nextQuiz() { if (!quizAnswered)
+    return; if (quizIndex < quizQuestions.length - 1) {
+    quizIndex++;
+    quizAnswered = false;
+    showQuestion();
+}
+else {
+    db.activity.push({ userId: session, name: 'اختبار لغتي', points: quizScore, at: new Date().toISOString() });
+    db.scores[session] = (db.scores[session] || 0) + quizScore;
+    save();
+    document.getElementById('quizBox').innerHTML = "<div class=\"empty\"><div style=\"font-size:55px\">\uD83C\uDFC6</div><h2>\u0627\u0646\u062A\u0647\u0649 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631!</h2><b style=\"font-size:32px;color:var(--pine)\">".concat(quizScore, " / 50</b><p>\u062A\u0645 \u062D\u0641\u0638 \u0646\u062A\u064A\u062C\u062A\u0643 \u0641\u064A \u0633\u062C\u0644 \u0625\u0646\u062C\u0627\u0632\u0627\u062A\u0643.</p><button class=\"btn primary\" onclick=\"renderQuiz()\">\u0625\u0639\u0627\u062F\u0629 \u0627\u0644\u0627\u062E\u062A\u0628\u0627\u0631</button></div>");
+    renderHome();
+} }
+function openUserModal(id) { var u = id ? db.users.find(function (x) { return x.id === id; }) : null; document.getElementById('userModalTitle').textContent = u ? 'تعديل بيانات المستخدم' : 'إضافة مستخدم جديد'; document.getElementById('editId').value = (u === null || u === void 0 ? void 0 : u.id) || ''; document.getElementById('newName').value = (u === null || u === void 0 ? void 0 : u.name) || ''; document.getElementById('newRole').value = (u === null || u === void 0 ? void 0 : u.role) || 'طالبة'; document.getElementById('newCode').value = (u === null || u === void 0 ? void 0 : u.code) || ''; document.getElementById('newGrade').value = (u === null || u === void 0 ? void 0 : u.grade) || 'الأول الابتدائي'; document.getElementById('newClass').value = (u === null || u === void 0 ? void 0 : u.classNo) || '1'; roleFields(); fillStudentSelect((u === null || u === void 0 ? void 0 : u.linkedStudent) || ''); document.getElementById('userModal').classList.add('show'); }
+function closeModal() { document.getElementById('userModal').classList.remove('show'); }
+function roleFields() { var role = document.getElementById('newRole').value; document.getElementById('studentFields').style.display = role === 'طالبة' ? 'grid' : 'none'; document.getElementById('linkField').style.display = role === 'ولي أمر' ? 'grid' : 'none'; }
+function fillStudentSelect(sel) { var students = db.users.filter(function (u) { return u.role === 'طالبة'; }); document.getElementById('linkedStudent').innerHTML = '<option value="">اختاري الطالبة</option>' + students.map(function (s) { return "<option value=\"".concat(s.id, "\" ").concat(s.id === sel ? 'selected' : '', ">").concat(esc(s.name), "</option>"); }).join(''); }
+function saveUser() { var id = document.getElementById('editId').value, name = document.getElementById('newName').value.trim(), role = document.getElementById('newRole').value, code = document.getElementById('newCode').value.trim(); if (!name || !code) {
+    toast('يرجى إدخال الاسم ورمز الدخول');
+    return;
+} var duplicate = db.users.find(function (u) { return u.name.toLowerCase() === name.toLowerCase() && u.id !== id; }); if (duplicate) {
+    toast('يوجد حساب آخر بالاسم نفسه؛ استخدمي اسماً مميزاً');
+    return;
+} var obj = { id: id || uid(), name: name, role: role, code: code, active: true, grade: role === 'طالبة' ? document.getElementById('newGrade').value : '', classNo: role === 'طالبة' ? document.getElementById('newClass').value : '', linkedStudent: role === 'ولي أمر' ? document.getElementById('linkedStudent').value : '' }; if (role === 'ولي أمر' && !obj.linkedStudent) {
+    toast('اختاري الطالبة المرتبطة بولي الأمر');
+    return;
+} if (id) {
+    var ix = db.users.findIndex(function (u) { return u.id === id; });
+    db.users[ix] = __assign(__assign({}, db.users[ix]), obj);
+}
+else
+    db.users.push(obj); save(); closeModal(); renderUsers(); renderHome(); toast(id ? 'تم تحديث الحساب' : 'تم إنشاء الحساب بنجاح'); }
+function renderUsers() { var _a, _b; if (!db || !me() || me().role !== 'مديرة')
+    return; var q = (((_a = document.getElementById('userSearch')) === null || _a === void 0 ? void 0 : _a.value) || '').toLowerCase(), f = ((_b = document.getElementById('userFilter')) === null || _b === void 0 ? void 0 : _b.value) || ''; var arr = db.users.filter(function (u) { return u.name.toLowerCase().includes(q) && (!f || u.role === f); }); document.getElementById('usersRows').innerHTML = arr.length ? arr.map(function (u) { return "<tr><td><b>".concat(esc(u.name), "</b></td><td>").concat(u.role, "</td><td>").concat(esc(u.grade || '—'), " ").concat(u.classNo ? ' / ' + esc(u.classNo) : '', "</td><td><code>").concat(esc(u.code), "</code></td><td><span class=\"tag ").concat(u.active === false ? 'red' : '', "\">").concat(u.active === false ? 'معطل' : 'نشط', "</span></td><td><button class=\"btn ghost small\" onclick=\"openUserModal('").concat(u.id, "')\">\u062A\u0639\u062F\u064A\u0644</button> <button class=\"btn ").concat(u.active === false ? 'soft' : 'danger', " small\" onclick=\"toggleUser('").concat(u.id, "')\">").concat(u.active === false ? 'تفعيل' : 'تعطيل', "</button> ").concat(u.id !== 'u-admin' ? "<button class=\"btn danger small\" onclick=\"deleteUser('".concat(u.id, "')\">\u062D\u0630\u0641</button>") : '', "</td></tr>"); }).join('') : '<tr><td colspan="6" class="empty">لا توجد حسابات مطابقة.</td></tr>'; var roles = ['طالبة', 'ولي أمر', 'معلمة', 'مديرة']; document.getElementById('userStats').innerHTML = roles.map(function (r) { return "<div class=\"stat\"><div><strong>".concat(db.users.filter(function (u) { return u.role === r; }).length, "</strong><small>").concat(r, "</small></div></div>"); }).join(''); }
+function toggleUser(id) { var u = db.users.find(function (x) { return x.id === id; }); if (!u)
+    return; u.active = u.active === false; save(); renderUsers(); toast(u.active ? 'تم تفعيل الحساب' : 'تم تعطيل الحساب'); }
+function deleteUser(id) { var u = db.users.find(function (x) { return x.id === id; }); if (!u || !confirm('هل أنت متأكدة من حذف حساب ' + u.name + '؟'))
+    return; db.users = db.users.filter(function (x) { return x.id !== id; }); save(); renderUsers(); renderHome(); toast('تم حذف الحساب'); }
+function renderClasses() { if (!me() || me().role !== 'مديرة')
+    return; document.getElementById('classList').innerHTML = db.classes.map(function (c, i) { return "<div style=\"display:flex;justify-content:space-between;align-items:center;padding:12px;border-bottom:1px solid var(--line)\"><div><b>".concat(esc(c), "</b><div class=\"muted\" style=\"font-size:11px\">").concat(db.users.filter(function (u) { return u.role === 'طالبة' && (u.grade + ' - ' + u.classNo) === c; }).length, " \u0637\u0627\u0644\u0628\u0629</div></div><button class=\"btn danger small\" onclick=\"removeClass(").concat(i, ")\">\u062D\u0630\u0641</button></div>"); }).join('') || '<div class="empty">لا توجد فصول بعد.</div>'; }
+function addClass() { var c = prompt('اكتبي اسم الصف والفصل، مثال: الرابع الابتدائي - 2'); if (!c)
+    return; if (!db.classes.includes(c.trim()))
+    db.classes.push(c.trim()); save(); renderClasses(); toast('تمت إضافة الفصل'); }
+function removeClass(i) { if (!confirm('حذف هذا الفصل من القائمة؟'))
+    return; db.classes.splice(i, 1); save(); renderClasses(); }
+function renderTeacherLessons() { var _a; if (((_a = me()) === null || _a === void 0 ? void 0 : _a.role) !== 'معلمة')
+    return; var sel = document.getElementById('lessonStudent'); if (sel) {
+    var old = sel.value;
+    sel.innerHTML = '<option value="all">جميع الطالبات</option>' + db.users.filter(function (x) { return x.role === 'طالبة'; }).map(function (x) { return "<option value=\"".concat(x.id, "\">").concat(esc(x.name), "</option>"); }).join('');
+    if (old)
+        sel.value = old;
+} var arr = (db.lessons || []); document.getElementById('teacherLessonList').innerHTML = arr.length ? arr.slice().reverse().map(function (l) { var _a; return "<div class=\"card\"><div class=\"cardicon\">\uD83D\uDCD8</div><h3>".concat(esc(l.title), "</h3><p>").concat(esc(l.text).slice(0, 180), "</p><small class=\"muted\">").concat(l.studentId === 'all' ? 'جميع الطالبات' : esc(((_a = db.users.find(function (x) { return x.id === l.studentId; })) === null || _a === void 0 ? void 0 : _a.name) || 'طالبة'), "</small><div style=\"margin-top:10px\"><button class=\"btn soft small\" onclick=\"say(").concat(jsq(l.text), ")\">\uD83D\uDD0A \u0627\u0633\u062A\u0645\u0627\u0639</button> <button class=\"btn danger small\" onclick=\"deleteTeacherLesson('").concat(l.id, "')\">\u062D\u0630\u0641</button></div></div>"); }).join('') : '<div class="empty">لم تتم إضافة دروس بعد.</div>'; }
+function createTeacherLesson() { var _a; if (((_a = me()) === null || _a === void 0 ? void 0 : _a.role) !== 'معلمة') {
+    toast('هذه الصلاحية للمعلمة فقط');
+    return;
+} var title = document.getElementById('lessonTitle').value.trim(), textValue = document.getElementById('lessonText').value.trim(), studentId = document.getElementById('lessonStudent').value; if (!title || !textValue) {
+    toast('اكتبي عنوان الدرس ومحتواه');
+    return;
+} db.lessons = db.lessons || []; db.lessons.push({ id: uid(), title: title, text: textValue, studentId: studentId, createdAt: new Date().toISOString(), teacherId: session }); save(); document.getElementById('lessonTitle').value = ''; document.getElementById('lessonText').value = ''; renderTeacherLessons(); renderReading(); toast('تم نشر الدرس بنجاح'); }
+function openCustomLesson(id) { var l = (db.lessons || []).find(function (x) { return x.id === id; }); if (!l)
+    return; showLessonPage(l.title, l.text, 'درس أضافته المعلمة · ' + (l.studentId === 'all' ? 'موجه لجميع الطالبات' : 'درس مخصص'), 8); }
+function deleteTeacherLesson(id) { var _a; if (((_a = me()) === null || _a === void 0 ? void 0 : _a.role) !== 'معلمة')
+    return; if (!confirm('حذف هذا الدرس؟'))
+    return; db.lessons = (db.lessons || []).filter(function (x) { return x.id !== id; }); save(); renderTeacherLessons(); renderReading(); }
+function renderAssignments() { var u = me(); if (!u)
+    return; var arr = db.assignments.filter(function (a) { return u.role === 'مديرة' || u.role === 'معلمة' || a.studentId === u.id; }); if (u.role === 'طالبة' || u.role === 'ولي أمر') {
+    document.getElementById('assignmentList').innerHTML = arr.length ? arr.map(function (a) { return "<div style=\"padding:13px;border-bottom:1px solid var(--line)\"><b>".concat(esc(a.title), "</b><p class=\"muted\">").concat(esc(a.desc || ''), "</p><span class=\"tag\">").concat(a.done ? 'تم التسليم' : 'بانتظار الإنجاز', "</span> ").concat(u.role === 'طالبة' && !a.done ? "<button class=\"btn soft small\" onclick=\"submitAssignment('".concat(a.id, "')\">\u062A\u0633\u0644\u064A\u0645 \u0627\u0644\u0648\u0627\u062C\u0628</button>") : '', "</div>"); }).join('') : '<div class="empty">لا توجد واجبات مسندة إليك حالياً.</div>';
+}
+else {
+    document.getElementById('assignmentList').innerHTML = "<div class=\"formgrid\"><div class=\"field\"><label>\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0648\u0627\u062C\u0628</label><input id=\"assTitle\" placeholder=\"\u0645\u062B\u0627\u0644: \u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u062D\u0631\u0648\u0641\"></div><div class=\"field\"><label>\u0627\u0644\u0637\u0627\u0644\u0628\u0629</label><select id=\"assStudent\">".concat(db.users.filter(function (x) { return x.role === 'طالبة'; }).map(function (x) { return "<option value=\"".concat(x.id, "\">").concat(esc(x.name), "</option>"); }).join(''), "</select></div></div><div class=\"field\"><label>\u062A\u0639\u0644\u064A\u0645\u0627\u062A \u0627\u0644\u0648\u0627\u062C\u0628</label><textarea id=\"assDesc\" rows=\"2\" placeholder=\"\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u0645\u0637\u0644\u0648\u0628 \u0645\u0646 \u0627\u0644\u0637\u0627\u0644\u0628\u0629\"></textarea></div><div class=\"field\"><label>\u062A\u0627\u0631\u064A\u062E \u0627\u0644\u0648\u0627\u062C\u0628</label><input id=\"assDate\" type=\"date\" value=\"").concat(new Date().toISOString().slice(0, 10), "\"></div><button class=\"btn primary\" onclick=\"createAssignment()\">\u0625\u0633\u0646\u0627\u062F \u0627\u0644\u0648\u0627\u062C\u0628 \u0627\u0644\u064A\u0648\u0645\u064A</button><hr style=\"border:0;border-top:1px solid var(--line);margin:18px 0\">").concat(db.assignments.map(function (a) { var _a; return "<p><b>".concat(esc(a.title), "</b> \u2014 ").concat(esc(((_a = db.users.find(function (x) { return x.id === a.studentId; })) === null || _a === void 0 ? void 0 : _a.name) || 'حساب محذوف'), " <span class=\"tag\">").concat(a.done ? 'تم التسليم' : 'قيد التنفيذ', "</span></p>"); }).join(''));
+} }
+function createAssignment() { var _a; var title = document.getElementById('assTitle').value.trim(), studentId = document.getElementById('assStudent').value; if (!title || !studentId) {
+    toast('أدخلي عنوان الواجب واختاري الطالبة');
+    return;
+} db.assignments.push({ id: uid(), title: title, desc: document.getElementById('assDesc').value, studentId: studentId, dueDate: ((_a = document.getElementById('assDate')) === null || _a === void 0 ? void 0 : _a.value) || new Date().toISOString().slice(0, 10), done: false }); save(); renderAssignments(); toast('تم إسناد الواجب'); }
+function submitAssignment(id) { var a = db.assignments.find(function (x) { return x.id === id; }); if (a) {
+    a.done = true;
+    save();
+    renderAssignments();
+    toast('تم تسجيل تسليم الواجب');
+} }
+function renderReports() { if (!me() || !['مديرة', 'معلمة'].includes(me().role))
+    return; var students = db.users.filter(function (x) { return x.role === 'طالبة'; }); document.getElementById('reportStats').innerHTML = [['👩‍🎓', students.length, 'الطالبات'], ['⭐', db.activity.reduce(function (s, a) { return s + a.points; }, 0), 'النقاط المسجلة'], ['📘', db.activity.length, 'الأنشطة'], ['📝', db.assignments.length, 'الواجبات']].map(function (s) { return "<div class=\"stat\"><div class=\"sico\">".concat(s[0], "</div><div><strong>").concat(s[1], "</strong><small>").concat(s[2], "</small></div></div>"); }).join(''); document.getElementById('reportRows').innerHTML = students.map(function (s) { var a = db.activity.filter(function (x) { return x.userId === s.id; }); return "<tr><td>".concat(esc(s.name), "</td><td>").concat(esc(s.grade || '—'), "</td><td>").concat(a.reduce(function (n, x) { return n + x.points; }, 0), "</td><td>").concat(a.length, "</td></tr>"); }).join('') || '<tr><td colspan="4">لا توجد طالبات مسجلات بعد.</td></tr>'; }
+function renderParent() {
+    var u = me();
+    if (!u || u.role !== 'ولي أمر')
+        return;
+    var child = db.users.find(function (x) { return x.id === u.linkedStudent; });
+    if (!child) {
+        document.getElementById('parentPanel').innerHTML = '<div class="empty">لم يتم ربط طالبة بهذا الحساب. راجعي إدارة المدرسة.</div>';
+        return;
+    }
+    var a = db.activity.filter(function (x) { return x.userId === child.id; }), points = a.reduce(function (s, x) { return s + x.points; }, 0), tasks = db.assignments.filter(function (x) { return x.studentId === child.id; }), done = tasks.filter(function (x) { return x.done; }).length, level = points >= 50 ? 'متقدم' : points >= 20 ? 'جيد جداً' : points >= 5 ? 'في طور التقدم' : 'يحتاج إلى مزيد من التدريب';
+    document.getElementById('parentPanel').innerHTML = "<h2>\u0645\u0644\u0641 \u0627\u0644\u0637\u0627\u0644\u0628\u0629: ".concat(esc(child.name), "</h2><p class=\"muted\">").concat(esc(child.grade || 'لم يحدد الصف'), " \u00B7 \u0627\u0644\u0641\u0635\u0644 ").concat(esc(child.classNo || '—'), "</p><div class=\"stats\"><div class=\"stat\"><div><strong>").concat(level, "</strong><small>\u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u062F\u0631\u0627\u0633\u064A \u062D\u0633\u0628 \u0627\u0644\u0623\u0646\u0634\u0637\u0629</small></div></div><div class=\"stat\"><div><strong>").concat(points, "</strong><small>\u0646\u0642\u0627\u0637 \u0627\u0644\u0625\u0646\u062C\u0627\u0632</small></div></div><div class=\"stat\"><div><strong>").concat(a.length, "</strong><small>\u0627\u0644\u0623\u0646\u0634\u0637\u0629 \u0627\u0644\u0645\u0646\u062C\u0632\u0629</small></div></div><div class=\"stat\"><div><strong>").concat(done, "/").concat(tasks.length, "</strong><small>\u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A \u0627\u0644\u0645\u0633\u0644\u0651\u0645\u0629</small></div></div></div><h3>\u0623\u0646\u0634\u0637\u0629 \u0648\u062F\u0631\u0648\u0633 \u0627\u0628\u0646\u062A\u064A</h3>").concat(a.length ? a.slice().reverse().map(function (x) { return "<div style=\"padding:10px 0;border-bottom:1px solid var(--line)\"><b>".concat(esc(x.name), "</b><div class=\"muted\" style=\"font-size:11px\">").concat(x.points || 0, " \u0646\u0642\u0637\u0629 \u00B7 ").concat(x.at ? new Date(x.at).toLocaleDateString('ar-SA') : '', "</div></div>"); }).join('') : '<p class="muted">لم تسجل ابنتك أنشطة بعد.</p>', "<h3 style=\"margin-top:22px\">\u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A \u0627\u0644\u064A\u0648\u0645\u064A\u0629</h3>").concat(tasks.length ? tasks.map(function (x) { return "<div style=\"padding:10px 0;border-bottom:1px solid var(--line)\"><b>".concat(esc(x.title), "</b><p class=\"muted\">").concat(esc(x.desc || ''), "</p><span class=\"tag ").concat(x.done ? '' : 'gold', "\">").concat(x.done ? 'تم التسليم' : 'بانتظار الإنجاز', "</span></div>"); }).join('') : '<p class="muted">لا توجد واجبات مسندة حالياً.</p>');
+}
+function saveSettings() { var u = me(), name = document.getElementById('settingName').value.trim(), old = document.getElementById('settingOld').value, newc = document.getElementById('settingNew').value; if (!name) {
+    toast('الاسم مطلوب');
+    return;
+} if (old && old !== u.code) {
+    toast('رمز الدخول الحالي غير صحيح');
+    return;
+} if (newc && newc.length < 4) {
+    toast('اجعلي الرمز 4 خانات على الأقل');
+    return;
+} u.name = name; if (newc)
+    u.code = newc; save(); document.getElementById('topUser').textContent = u.name + ' · ' + u.role; toast('تم حفظ إعدادات الحساب'); renderHome(); }
+document.getElementById('settingName').addEventListener('focus', function () { if (me())
+    document.getElementById('settingName').value = me().name; });
+function exportData() { var rows = __spreadArray([['اسم الطالبة', 'الصف', 'النقاط', 'الأنشطة']], __read(db.users.filter(function (u) { return u.role === 'طالبة'; }).map(function (u) { var a = db.activity.filter(function (x) { return x.userId === u.id; }); return [u.name, u.grade, a.reduce(function (s, x) { return s + x.points; }, 0), a.length]; })), false); var csv = '\uFEFF' + rows.map(function (r) { return r.map(function (x) { return '"' + String(x !== null && x !== void 0 ? x : '').replace(/"/g, '""') + '"'; }).join(','); }).join('\n'); var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8' })); a.download = 'تقارير-أكاديمية-لغتي.csv'; a.click(); URL.revokeObjectURL(a.href); }
+// initialize content
+renderLetters();
+renderSounds();
+renderReading();
+renderQuiz();
+</script>
+<script id="addons">"use strict";
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+(function () {
+    var $ = function (id) { return document.getElementById(id); }, TH = 'lughti_theme';
+    function theme(t) { document.documentElement.dataset.theme = t; try {
+        localStorage.setItem(TH, t);
+    }
+    catch (e) { } $('thBtn').textContent = t === 'dark' ? '☀️' : '🌙'; }
+    var tb = document.querySelector('.topright'), b = document.createElement('button');
+    b.id = 'thBtn';
+    b.className = 'btn ghost small';
+    b.title = 'الوضع الليلي';
+    b.onclick = function () { return theme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'); };
+    tb.prepend(b);
+    theme((function () { try {
+        return localStorage.getItem(TH);
+    }
+    catch (e) {
+        return 0;
+    } })() || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'));
+    // إخفاء تلميح التجربة الأولى بعد أول استخدام
+    function hint() { var n = document.querySelector('#loginScreen .notice'); if (n)
+        n.style.display = (db.users.length === 1 && db.users[0].code === '2468') ? '' : 'none'; }
+    hint();
+    var _lo = logout;
+    logout = function () { _lo(); hint(); };
+    var _sw = showWorkspace;
+    showWorkspace = function () { _sw(); if (me().role === 'مديرة' && me().code === '2468')
+        setTimeout(function () { return toast('⚠️ غيّري رمز المديرة الافتراضي من الإعدادات'); }, 600); };
+    // أسئلة أكثر + اختبار عشوائي ١٠ أسئلة
+    var Q = function (q, o, c, w) { return ({ q: q, opts: o, correct: c, why: w }); };
+    var bank = quizQuestions.slice().concat([
+        Q('أي كلمة تبدأ بحرف السين؟', ['سمكة', 'جمل', 'قمر'], 0, 'سمكة تبدأ بحرف السين.'),
+        Q('ما الحرف الأول في كلمة «شمس»؟', ['س', 'ش', 'ص'], 1, 'الحرف الأول هو الشين.'),
+        Q('أي كلمة فيها لام شمسية؟', ['القمر', 'الشمس', 'الكتاب'], 1, 'اللام في الشمس لا تُنطق.'),
+        Q('أي كلمة فيها لام قمرية؟', ['الرجل', 'الليل', 'القمر'], 2, 'اللام في القمر تُنطق بوضوح.'),
+        Q('كلمة «مدرسة» تنتهي بـ:', ['تاء مربوطة', 'تاء مفتوحة', 'هاء'], 0, 'مدرسة تنتهي بتاء مربوطة.'),
+        Q('أي كلمة تنتهي بتاء مفتوحة؟', ['وردة', 'بيت', 'مكتبة'], 1, 'بيت تنتهي بتاء مفتوحة.'),
+        Q('ما نوع كلمة «يكتب»؟', ['اسم', 'فعل', 'حرف'], 1, 'يكتب فعل.'),
+        Q('ما نوع كلمة «مدرسة»؟', ['اسم', 'فعل', 'حرف'], 0, 'مدرسة اسم.'),
+        Q('ما نوع كلمة «في»؟', ['اسم', 'فعل', 'حرف'], 2, 'في حرف جر.'),
+        Q('أي علامة تنهي الجملة الخبرية؟', ['.', '؟', '،'], 0, 'نضع النقطة في نهاية الجملة.'),
+        Q('أي حرف من حروف المد؟', ['ب', 'و', 'ك'], 1, 'الواو من حروف المد.'),
+        Q('كم عدد حروف اللغة العربية؟', ['٢٨', '٢٦', '٣٠'], 0, 'عدد الحروف ٢٨ حرفًا.'),
+        Q('ما الحركة فوق الحرف في «بَ»؟', ['فتحة', 'ضمة', 'كسرة'], 0, 'هذه فتحة.'),
+        Q('ما الحركة فوق الحرف في «بُ»؟', ['فتحة', 'ضمة', 'كسرة'], 1, 'هذه ضمة.'),
+        Q('أي كلمة تبدأ بحرف القاف؟', ['قمر', 'نمر', 'ذئب'], 0, 'قمر تبدأ بالقاف.')
+    ]);
+    var _rq = renderQuiz;
+    renderQuiz = function () { var a = bank.slice().sort(function () { return Math.random() - .5; }).slice(0, 10); quizQuestions.length = 0; a.forEach(function (x) { return quizQuestions.push(x); }); _rq(); };
+    // صور الحروف + نطق الكلمة + تقدم الحروف
+    var EM = '🦁,🦆,🍎,🦊,🐪,🐎,🐑,🐻,🌽,🍒,🌸,🐟,☀️,🦅,🐸,✈️,✉️,🍇,🦌,🦋,🌙,📖,🍋,🍌,🐝,🌙,🌹,✋'.split(',');
+    var _sl = showLetterDetail;
+    showLetterDetail = function () { _sl(); var l = letters[selectedLetter], bl = document.querySelector('#letterDetail .bigletter'); if (bl) {
+        var d = document.createElement('div');
+        d.style.cssText = 'font-size:42px;text-align:center';
+        d.innerHTML = (EM[selectedLetter] || '') + "<div><button class=\"btn soft small\" onclick=\"say('".concat(l[2], "')\">\uD83D\uDD0A ").concat(l[2], "</button></div>");
+        bl.after(d);
+    } };
+    var _rl = renderLetters;
+    renderLetters = function () { _rl(); var g = $('letterGrid'); if (!g)
+        return; var n = new Set(db.activity.filter(function (a) { return a.userId === session && String(a.name).startsWith('حرف '); }).map(function (a) { return a.name; })).size; var p = $('lp'); if (!p) {
+        p = document.createElement('div');
+        p.id = 'lp';
+        g.before(p);
+    } p.innerHTML = "<div style=\"margin:0 0 14px\"><b>\uD83C\uDF31 \u0623\u062A\u0642\u0646\u062A\u0650 ".concat(n, " \u0645\u0646 28 \u062D\u0631\u0641\u064B\u0627</b><div class=\"progress\"><span style=\"width:").concat(n / 28 * 100, "%\"></span></div></div>"); };
+    // رحلتي: مستوى وأوسمة وسلسلة أيام
+    var LV = [['بذرة', '🌱'], ['برعم', '🌿'], ['وردة', '🌸'], ['شجرة', '🌳'], ['نجمة', '🌟']];
+    function streak(a) { var d = new Set(a.map(function (x) { return x.at.slice(0, 10); })); var n = 0, t = new Date(); while (d.has(t.toISOString().slice(0, 10))) {
+        n++;
+        t.setDate(t.getDate() - 1);
+    } return n; }
+    var _rh = renderHome;
+    renderHome = function () {
+        _rh();
+        var o = $('journey');
+        if (o)
+            o.remove();
+        var u = me();
+        if (u.role !== 'طالبة')
+            return;
+        var a = myActivities(), p = a.reduce(function (s, x) { return s + (x.points || 0); }, 0), i = Math.min(4, Math.floor(p / 100)), L = a.filter(function (x) { return String(x.name).startsWith('حرف '); }).length, qz = Math.max.apply(Math, __spreadArray([0], __read(a.filter(function (x) { return x.name === 'اختبار لغتي'; }).map(function (x) { return x.points || 0; })), false));
+        var B = [['🥇', 'أول إنجاز', a.length > 0], ['🔤', '٥ حروف', L >= 5], ['🧠', 'اختبار ٥٠+', qz >= 50], ['⭐', '١٠٠ نقطة', p >= 100], ['🔥', '٣ أيام متتالية', streak(a) >= 3]];
+        var d = document.createElement('div');
+        d.id = 'journey';
+        d.className = 'panel';
+        d.style.marginBottom = '14px';
+        d.innerHTML = "<div class=\"lvl\"><div class=\"em\">".concat(LV[i][1], "</div><div><b>\u0645\u0633\u062A\u0648\u0627\u0643: ").concat(LV[i][0], "</b> \u00B7 \uD83D\uDD25 ").concat(streak(a), " \u0623\u064A\u0627\u0645 \u0645\u062A\u062A\u0627\u0644\u064A\u0629<div class=\"progress\"><span style=\"width:").concat(p % 100, "%\"></span></div><small class=\"muted\">").concat(i < 4 ? (100 - p % 100) + ' نقطة للمستوى التالي' : 'أعلى مستوى!', "</small></div></div><div class=\"badges\">").concat(B.map(function (x) { return "<span class=\"bdg ".concat(x[2] ? '' : 'off', "\">").concat(x[0], " ").concat(x[1], "</span>"); }).join(''), "</div>");
+        $('homeStats').after(d);
+    };
+    // لوحة الشرف
+    var sec = document.createElement('section');
+    sec.className = 'view';
+    sec.id = 'v-board';
+    sec.innerHTML = '<div class="pagehead"><div><h1>لوحة الشرف 🏆</h1><p>أعلى الطالبات نقاطًا في الأكاديمية.</p></div></div><div class="panel" id="boardBox"></div>';
+    $('v-settings').after(sec);
+    ['طالبة', 'معلمة', 'مديرة', 'ولي أمر'].forEach(function (r) { return navByRole[r] && navByRole[r].push(['board', '🏆', 'لوحة الشرف']); });
+    function board() { var r = db.users.filter(function (u) { return u.role === 'طالبة'; }).map(function (u) { return ({ n: u.name, id: u.id, p: db.activity.filter(function (a) { return a.userId === u.id; }).reduce(function (s, a) { return s + (a.points || 0); }, 0) }); }).filter(function (x) { return x.p > 0; }).sort(function (a, b) { return b.p - a.p; }).slice(0, 10); $('boardBox').innerHTML = r.length ? r.map(function (x, i) { return "<div class=\"rk\"><b class=\"n\">".concat(['🥇', '🥈', '🥉'][i] || i + 1, "</b><span class=\"nm\">").concat(esc(x.n)).concat(x.id === session ? ' <span class="tag gold">أنتِ</span>' : '', "</span><span class=\"tag\">").concat(x.p, " \u0646\u0642\u0637\u0629</span></div>"); }).join('') : '<p class="muted" style="text-align:center">لا توجد نقاط بعد — كوني الأولى! 🌱</p>'; }
+    var _nv = navigate;
+    navigate = function (id) { _nv(id); if (id === 'board')
+        board(); if (id === 'quiz')
+        renderQuiz(); };
+    renderQuiz();
+    // نافذة عامة
+    function ovl(h) { var o = document.createElement('div'); o.className = 'ovl'; o.innerHTML = '<div class="box">' + h + '</div>'; o.onclick = function (e) { if (e.target === o)
+        o.remove(); }; document.body.append(o); return o; }
+    var gen = function () { return String(Math.floor(100000 + Math.random() * 900000)); };
+    window.printCards = function (list) { var w = window.open('', '_blank'); if (!w)
+        return toast('اسمحي بالنوافذ المنبثقة للطباعة'); w.document.write('<!doctype html><meta charset=utf-8><title>بطاقات الدخول</title><style>body{font-family:Tahoma,sans-serif;direction:rtl;margin:12px}.c{display:inline-block;width:46%;margin:1.5%;border:2px dashed #17483d;border-radius:14px;padding:12px;vertical-align:top;page-break-inside:avoid}h3{margin:0;color:#17483d}code{font-size:22px;letter-spacing:2px;background:#eaf4ed;padding:2px 8px;border-radius:6px}small{color:#666}</style>' + list.map(function (u) { return "<div class=\"c\"><h3>\uD83C\uDF3F \u0645\u062F\u0631\u0633\u0629 \u0628\u0648\u0627\u0643\u064A\u0631</h3><div style=\"color:#2f8a69;font-weight:700\">\u0623\u0643\u0627\u062F\u064A\u0645\u064A\u0629 \u0644\u063A\u062A\u064A \u0627\u0644\u0630\u0643\u064A\u0629</div><p>\u0627\u0644\u0627\u0633\u0645: <b>".concat(esc(u.name), "</b><br>\u0631\u0645\u0632 \u0627\u0644\u062F\u062E\u0648\u0644: <code>").concat(esc(u.code), "</code></p><small>\u0628\u0631\u0645\u062C\u0629 \u0639\u0628\u062F\u0627\u0644\u0631\u062D\u0645\u0646 \u0627\u0644\u062C\u0628\u0631\u0646\u064A \u00B7 0573956195</small></div>"); }).join('') + '<script>onload=()=>print()<\/script>'); w.document.close(); };
+    window.bulkAdd = function () {
+        var gr = __spreadArray([], __read(document.querySelectorAll('#newGrade option')), false).map(function (o) { return o.value; }), cl = __spreadArray([], __read(document.querySelectorAll('#newClass option')), false).map(function (o) { return o.value; });
+        var o = ovl("<h2 style=\"margin-top:0\">\u2795 \u062A\u0633\u062C\u064A\u0644 \u062C\u0645\u0627\u0639\u064A \u0644\u0644\u0637\u0627\u0644\u0628\u0627\u062A</h2><p class=\"muted\">\u0627\u0643\u062A\u0628\u064A \u0627\u0633\u0645 \u0643\u0644 \u0637\u0627\u0644\u0628\u0629 \u0641\u064A \u0633\u0637\u0631\u060C \u0648\u0633\u064A\u064F\u0646\u0634\u0623 \u0644\u0643\u0644 \u0648\u0627\u062D\u062F\u0629 \u0631\u0645\u0632 \u062F\u062E\u0648\u0644 \u0639\u0634\u0648\u0627\u0626\u064A.</p><div class=\"field\"><label>\u0627\u0644\u0623\u0633\u0645\u0627\u0621</label><textarea id=\"bn\" rows=\"7\" placeholder=\"\u0633\u0627\u0631\u0629 \u0645\u062D\u0645\u062F&#10;\u0646\u0648\u0631\u0629 \u0623\u062D\u0645\u062F\"></textarea></div><div class=\"formgrid\"><div class=\"field\"><label>\u0627\u0644\u0635\u0641</label><select id=\"bg\">".concat(gr.map(function (x) { return "<option>".concat(esc(x), "</option>"); }).join(''), "</select></div><div class=\"field\"><label>\u0627\u0644\u0641\u0635\u0644</label><select id=\"bc\">").concat(cl.map(function (x) { return "<option>".concat(esc(x), "</option>"); }).join(''), "</select></div></div><button class=\"btn primary\" id=\"bgo\">\u0625\u0646\u0634\u0627\u0621 \u0627\u0644\u062D\u0633\u0627\u0628\u0627\u062A</button>"));
+        o.querySelector('#bgo').onclick = function () {
+            var names = __spreadArray([], __read(new Set(o.querySelector('#bn').value.split('\n').map(function (x) { return x.replace(/\s+/g, ' ').trim(); }).filter(Boolean))), false), made = [], skip = [];
+            names.forEach(function (n) { if (db.users.some(function (u) { return u.name.toLowerCase() === n.toLowerCase(); }))
+                return skip.push(n); var c; do {
+                c = gen();
+            } while (db.users.some(function (u) { return u.code === c; })); var u = { id: uid(), name: n, role: 'طالبة', code: c, active: true, grade: o.querySelector('#bg').value, classNo: o.querySelector('#bc').value, linkedStudent: '' }; db.users.push(u); made.push(u); });
+            save();
+            renderUsers();
+            window._made = made;
+            o.querySelector('.box').innerHTML = "<h2 style=\"margin-top:0\">\u2705 \u062A\u0645 \u0625\u0646\u0634\u0627\u0621 ".concat(made.length, " \u062D\u0633\u0627\u0628</h2>").concat(skip.length ? "<p class=\"muted\">\u062A\u0645 \u062A\u062E\u0637\u064A (\u0645\u0648\u062C\u0648\u062F\u0629): ".concat(skip.map(esc).join('، '), "</p>") : '', "<div class=\"tablewrap\"><table><tr><th>\u0627\u0644\u0627\u0633\u0645</th><th>\u0627\u0644\u0631\u0645\u0632</th></tr>").concat(made.map(function (u) { return "<tr><td>".concat(esc(u.name), "</td><td><code>").concat(u.code, "</code></td></tr>"); }).join(''), "</table></div><div class=\"toolbar\" style=\"margin-top:12px\"><button class=\"btn primary\" onclick=\"printCards(window._made)\">\uD83D\uDDA8\uFE0F \u0637\u0628\u0627\u0639\u0629 \u0627\u0644\u0628\u0637\u0627\u0642\u0627\u062A</button><button class=\"btn ghost\" onclick=\"this.closest('.ovl').remove()\">\u0625\u063A\u0644\u0627\u0642</button></div>");
+        };
+    };
+    var ph = document.querySelector('#v-users .pagehead');
+    if (ph) {
+        var w_1 = document.createElement('div');
+        w_1.className = 'toolbar';
+        var a = ph.querySelector('button');
+        a && w_1.append(a);
+        [['👥 تسجيل جماعي', 'bulkAdd()'], ['🖨️ بطاقات الدخول', "printCards(db.users.filter(u=>u.role!=='مديرة'))"]].forEach(function (_a) {
+            var _b = __read(_a, 2), t = _b[0], f = _b[1];
+            var x = document.createElement('button');
+            x.className = 'btn ghost';
+            x.textContent = t;
+            x.setAttribute('onclick', f);
+            w_1.append(x);
+        });
+        ph.append(w_1);
+    }
+    // نسخ احتياطي كامل
+    var st = document.createElement('div');
+    st.className = 'panel';
+    st.style.cssText = 'max-width:600px;margin-top:14px';
+    st.innerHTML = '<h3 style="margin-top:0">💾 النسخ الاحتياطي (للمديرة)</h3><p class="muted">لنقل كل البيانات إلى جهاز آخر: صدّري ملفًا ثم استورديه هناك.</p><div class="toolbar"><button class="btn primary" id="bkx">⬇️ تصدير نسخة</button><label class="btn gold" style="margin:0">⬆️ استيراد<input type="file" accept=".json" hidden id="bki"></label></div>';
+    $('v-settings').append(st);
+    $('bkx').onclick = function () { var a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(db)], { type: 'application/json' })); a.download = 'lughati-backup-' + new Date().toISOString().slice(0, 10) + '.json'; if ('download' in a) {
+        a.click();
+    }
+    else {
+        ovl('<h2>💾 نسخة البيانات</h2><p class="muted">انسخي النص التالي واحفظيه في مكان آمن:</p><textarea readonly style="width:100%;height:170px">' + esc(JSON.stringify(db)) + '</textarea>');
+    } };
+    $('bki').onchange = function (e) { var f = e.target.files[0]; if (!f)
+        return; var r = new FileReader(); r.onload = function () { try {
+        var d = JSON.parse(r.result);
+        if (!Array.isArray(d.users) || !d.users.some(function (u) { return u.role === 'مديرة'; }))
+            throw 0;
+        if (!confirm('سيتم استبدال البيانات الحالية بالنسخة. متابعة؟'))
+            return;
+        localStorage.setItem(KEY, JSON.stringify(d));
+        location.reload();
+    }
+    catch (x) {
+        toast('ملف النسخة غير صالح');
+    } }; r.readAsText(f); };
+})();
+</script>
+<script id="fx2">"use strict";
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+(function () {
+    var $ = function (id) { return document.getElementById(id); }, RM = matchMedia('(prefers-reduced-motion:reduce)').matches, strip = function (t) { return t.replace(/[\u064B-\u0652]/g, ''); };
+    var mute = false, zi = 0;
+    try {
+        mute = localStorage.getItem('lughti_mute') === '1';
+        zi = +localStorage.getItem('lughti_zoom') || 0;
+    }
+    catch (e) { }
+    // أصوات
+    var AC;
+    function tone(f, d, t, ty, v) {
+        if (t === void 0) { t = 0; }
+        if (ty === void 0) { ty = 'sine'; }
+        if (v === void 0) { v = .14; }
+        if (mute)
+            return;
+        try {
+            AC = AC || new (window.AudioContext || window.webkitAudioContext)();
+            var o = AC.createOscillator(), g = AC.createGain(), n = AC.currentTime + t;
+            o.type = ty;
+            o.frequency.value = f;
+            g.gain.setValueAtTime(v, n);
+            g.gain.exponentialRampToValueAtTime(.001, n + d);
+            o.connect(g);
+            g.connect(AC.destination);
+            o.start(n);
+            o.stop(n + d);
+        }
+        catch (e) { }
+    }
+    var sfx = { ok: function () { return [523, 659, 784].forEach(function (f, i) { return tone(f, .18, i * .09); }); }, no: function () { return tone(180, .3, 0, 'sawtooth', .07); }, win: function () { return [523, 659, 784, 1047, 1319].forEach(function (f, i) { return tone(f, .25, i * .11); }); }, pop: function () { return tone(880, .07); } };
+    // قصاصات احتفال
+    var cv = document.createElement('canvas');
+    cv.style.cssText = 'position:fixed;top:0;right:0;bottom:0;left:0;width:100%;height:100%;pointer-events:none;z-index:250';
+    document.body.append(cv);
+    var cx = cv.getContext('2d');
+    var P = [], run = 0;
+    var fit = function () { cv.width = innerWidth; cv.height = innerHeight; };
+    fit();
+    addEventListener('resize', fit);
+    window.confetti = function (n, x, y) {
+        if (n === void 0) { n = 120; }
+        if (x === void 0) { x = .5; }
+        if (y === void 0) { y = .4; }
+        if (RM)
+            return;
+        var C = ['#e5b95f', '#4d9272', '#ff7a7a', '#7fb2ff', '#c79bff', '#ffffff'];
+        for (var i = 0; i < n; i++)
+            P.push({ x: cv.width * x, y: cv.height * y, vx: (Math.random() - .5) * 15, vy: Math.random() * -14 - 3, r: Math.random() * 5 + 3, c: C[i % 6], a: Math.random() * 6, s: (Math.random() - .5) * .35, l: 110 + Math.random() * 50 });
+        if (!run) {
+            run = 1;
+            loop();
+        }
+    };
+    function loop() { cx.clearRect(0, 0, cv.width, cv.height); P = P.filter(function (p) { return p.l-- > 0; }); P.forEach(function (p) { p.vy += .35; p.x += p.vx; p.y += p.vy; p.a += p.s; p.vx *= .99; cx.save(); cx.translate(p.x, p.y); cx.rotate(p.a); cx.globalAlpha = Math.min(1, p.l / 30); cx.fillStyle = p.c; cx.fillRect(-p.r, -p.r / 2, p.r * 2, p.r); cx.restore(); }); if (P.length)
+        requestAnimationFrame(loop);
+    else
+        run = 0; }
+    // شاشة افتتاحية وحروف عائمة
+    setTimeout(function () { var s = $('splash'); if (s) {
+        s.classList.add('out');
+        setTimeout(function () { return s.remove(); }, 600);
+    } }, 1100);
+    var ls = $('loginScreen');
+    ls.style.position = 'relative';
+    ls.style.overflow = 'hidden';
+    'ابتثجحخدرسشعفقكمنهوي'.split('').forEach(function (c, i) { var d = document.createElement('span'); d.className = 'dl'; d.textContent = c; d.style.cssText = "left:".concat((i * 37) % 95, "%;top:").concat((i * 53) % 90, "%;font-size:").concat(40 + i * 5 % 50, "px;animation-duration:").concat(6 + i % 5 * 2, "s;animation-delay:-").concat(i, "s"); ls.prepend(d); });
+    // أزرار الرأس: صوت وحجم الخط
+    var tr = document.querySelector('.topright');
+    var mk = function (t, ti, f) { var b = document.createElement('button'); b.className = 'btn ghost small hbtn'; b.textContent = t; b.title = ti; b.onclick = function () { return f(b); }; tr.prepend(b); return b; };
+    var bz = mk('🔠', 'حجم الخط', function () { zi = (zi + 1) % 3; document.body.style.zoom = [1, 1.12, 1.25][zi]; try {
+        localStorage.setItem('lughti_zoom', zi);
+    }
+    catch (e) { } });
+    document.body.style.zoom = [1, 1.12, 1.25][zi];
+    var bm = mk(mute ? '🔇' : '🔊', 'الأصوات', function (b) { mute = !mute; b.textContent = mute ? '🔇' : '🔊'; try {
+        localStorage.setItem('lughti_mute', mute ? 1 : 0);
+    }
+    catch (e) { } sfx.pop(); });
+    // ريبل + ميلان البطاقات + ظهور متدرج
+    window.PointerEvent && document.addEventListener('pointerdown', function (e) { var b = e.target.closest && e.target.closest('.btn,.navitem,.option,.sound'); if (!b || RM)
+        return; var r = b.getBoundingClientRect(), s = document.createElement('span'), d = Math.max(r.width, r.height) * 2; s.className = 'rip'; s.style.cssText = "width:".concat(d, "px;height:").concat(d, "px;left:").concat(e.clientX - r.left - d / 2, "px;top:").concat(e.clientY - r.top - d / 2, "px"); b.append(s); setTimeout(function () { return s.remove(); }, 600); });
+    if (matchMedia('(hover:hover)').matches && !RM && window.PointerEvent) {
+        document.addEventListener('pointermove', function (e) { var c = e.target.closest && e.target.closest('.card,.stat'); if (!c)
+            return; var r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5; c.style.transform = "perspective(700px) rotateY(".concat(x * -8, "deg) rotateX(").concat(y * 8, "deg) translateY(-4px)"); });
+        document.addEventListener('pointerout', function (e) { var c = e.target.closest && e.target.closest('.card,.stat'); if (c)
+            c.style.transform = ''; });
+    }
+    function stag() { if (RM)
+        return; document.querySelectorAll('.view.active .card,.view.active .stat,.view.active .lettergrid>*,.view.active .panel').forEach(function (e, i) { e.style.animation = 'pop .55s backwards'; e.style.animationDelay = Math.min(i * 35, 600) + 'ms'; }); }
+    function count() { if (RM)
+        return; document.querySelectorAll('#homeStats .stat strong').forEach(function (e) { var n = parseInt(e.textContent); if (isNaN(n) || n < 1)
+        return; var t0 = performance.now(); (function f(t) { var k = Math.min(1, (t - t0) / 900); e.textContent = Math.round(n * (1 - Math.pow(1 - k, 3))); if (k < 1)
+        requestAnimationFrame(f); })(t0); }); }
+    // بومة المساعدة
+    var m = document.createElement('div');
+    m.id = 'mas';
+    m.style.display = 'none';
+    m.innerHTML = '<div id="mb"></div><button id="mo" aria-label="بومة الأكاديمية">🦉</button>';
+    document.body.append(m);
+    var TIPS = ['اقرئي بصوت عالٍ؛ فالنطق الواضح يقوّي الحفظ 🔊', 'خمس دقائق كل يوم أفضل من ساعة في الأسبوع ⏱️', 'لا تخافي من الخطأ؛ كل خطأ خطوة نحو الإتقان 🌱', 'جرّبي تتبّع الحرف بإصبعك، فاليد تحفظ شكل الحرف ✍️', 'العبي لعبة الذاكرة لتثبيت الحروف وكلماتها 🎮', 'أنجزي تحدي اليوم لتحصلي على نقاط إضافية 🎯', 'اجمعي ١٠٠ نقطة لتحصلي على شهادة تقدير 🎓', 'اللام الشمسية لا تُنطق، واللام القمرية تُنطق 🌙'];
+    function talk(t, sp) { var b = $('mb'); b.textContent = t; b.classList.add('on'); clearTimeout(window._mt); window._mt = setTimeout(function () { return b.classList.remove('on'); }, 6500); if (sp)
+        say(t); }
+    $('mo').onclick = function () { talk(TIPS[Math.floor(Math.random() * TIPS.length)], 1); sfx.pop(); };
+    var _sw = showWorkspace;
+    showWorkspace = function () { _sw(); m.style.display = 'block'; setTimeout(function () { var u = me(); u && talk('مرحبًا ' + u.name.split(' ')[0] + '! أنا بومة الأكاديمية 🦉 اضغطي عليّ لتسمعي نصيحة.'); }, 1000); stag(); };
+    var _lo = logout;
+    logout = function () { _lo(); m.style.display = 'none'; };
+    // تفاعل الاختبار والإنجازات
+    var _aq = answerQuiz;
+    answerQuiz = function (i) { if (quizAnswered)
+        return; var ok = i === quizQuestions[quizIndex].correct; _aq(i); if (ok) {
+        sfx.ok();
+        confetti(35, .5, .55);
+    }
+    else {
+        sfx.no();
+        talk('لا بأس! حاولي في السؤال التالي 💪');
+    } };
+    var _nq = nextQuiz;
+    nextQuiz = function () { var last = quizAnswered && quizIndex >= quizQuestions.length - 1; _nq(); if (last) {
+        sfx.win();
+        confetti(220);
+    } };
+    var pts = function () { return myActivities().reduce(function (s, a) { return s + (a.points || 0); }, 0); };
+    var _ca = completeActivity;
+    completeActivity = function (n, p) { var b = db.activity.length, l0 = Math.floor(pts() / 100); _ca(n, p); if (db.activity.length > b) {
+        sfx.win();
+        confetti(110);
+        if (Math.floor(pts() / 100) > l0) {
+            setTimeout(function () { confetti(260, .5, .3); talk('🎉 ارتقيتِ إلى مستوى جديد! أنتِ رائعة', 1); }, 500);
+        }
+    } };
+    // الصفحة الرئيسية: تحدي اليوم + شهادة + عدّادات
+    window.cert = function () { var u = me(), w = window.open('', '_blank'); if (!w)
+        return toast('اسمحي بالنوافذ المنبثقة للطباعة'); w.document.write("<!doctype html><meta charset=utf-8><title>\u0634\u0647\u0627\u062F\u0629 \u062A\u0642\u062F\u064A\u0631</title><style>@page{size:A4 landscape;margin:0}body{margin:0;font-family:Tahoma,sans-serif;direction:rtl;display:grid;place-items:center;height:100vh}.c{width:90%;height:84%;border:10px double #c9a24a;border-radius:18px;text-align:center;padding:30px;box-sizing:border-box;background:radial-gradient(circle at 50% 0,#fff8e1,#fff)}h1{color:#17483d;font-size:44px;margin:10px}h2{font-size:40px;color:#b8860b;margin:14px}p{font-size:22px;color:#333}</style><div class=c><div style=\"font-size:60px\">\uD83C\uDFC5</div><h1>\u0634\u0647\u0627\u062F\u0629 \u062A\u0642\u062F\u064A\u0631</h1><p style=\"font-size:26px;color:#17483d;font-weight:700;margin:0\">\uD83C\uDFEB \u0645\u062F\u0631\u0633\u0629 \u0628\u0648\u0627\u0643\u064A\u0631</p><p>\u062A\u062A\u0642\u062F\u0645 \u0623\u0643\u0627\u062F\u064A\u0645\u064A\u0629 \u0644\u063A\u062A\u064A \u0627\u0644\u0630\u0643\u064A\u0629 \u0628\u0627\u0644\u0634\u0643\u0631 \u0648\u0627\u0644\u062A\u0642\u062F\u064A\u0631 \u0644\u0644\u0637\u0627\u0644\u0628\u0629</p><h2>".concat(esc(u.name), "</h2><p>\u0644\u062A\u0645\u064A\u0632\u0647\u0627 \u0641\u064A \u062A\u0639\u0644\u0645 \u0627\u0644\u0644\u063A\u0629 \u0627\u0644\u0639\u0631\u0628\u064A\u0629 \u0648\u062D\u0635\u0648\u0644\u0647\u0627 \u0639\u0644\u0649 <b>").concat(pts(), "</b> \u0646\u0642\u0637\u0629</p><p>").concat(new Date().toLocaleDateString('ar'), "</p><p style=\"font-size:14px;color:#777;margin-top:30px\">\u0628\u0631\u0645\u062C\u0629 \u0648\u062A\u0637\u0648\u064A\u0631 \u0639\u0628\u062F\u0627\u0644\u0631\u062D\u0645\u0646 \u0627\u0644\u062C\u0628\u0631\u0646\u064A \u00B7 0573956195</p></div><script>onload=()=>print()<\/script>")); w.document.close(); };
+    var _rh = renderHome;
+    renderHome = function () { _rh(); var d0 = $('daily'); if (d0)
+        d0.remove(); var u = me(); if (u.role === 'طالبة') {
+        var i = Math.floor(Date.now() / 864e5) % 28, l_1 = letters[i], done = db.activity.some(function (a) { return a.userId === session && a.name === 'حرف ' + l_1[1]; }), d = document.createElement('div');
+        d.id = 'daily';
+        d.className = 'panel dly';
+        d.innerHTML = "<div class=\"bl\">".concat(l_1[0], "</div><div style=\"flex:1\"><span class=\"tag gold\">\uD83C\uDFAF \u062A\u062D\u062F\u064A \u0627\u0644\u064A\u0648\u0645</span><h3 style=\"margin:6px 0 2px\">\u062A\u0639\u0644\u0651\u0645\u064A \u062D\u0631\u0641 ").concat(l_1[1], " \u0648\u062A\u062A\u0628\u0651\u0639\u064A\u0647</h3><small class=\"muted\">").concat(done ? '✓ أنجزتِ تحدي اليوم، أحسنتِ!' : 'اربحي نقاطًا إضافية', "</small></div><button class=\"btn gold\" onclick=\"navigate('letters');selectLetter(").concat(i, ")\">").concat(done ? 'مراجعة' : 'ابدئي', "</button>");
+        ($('journey') || $('homeStats')).after(d);
+        var j = $('journey');
+        if (j && pts() >= 100 && !j.querySelector('.cb')) {
+            var b = document.createElement('button');
+            b.className = 'btn gold small cb';
+            b.style.marginTop = '12px';
+            b.textContent = '🎓 اطبعي شهادة التقدير';
+            b.onclick = cert;
+            j.append(b);
+        }
+    } count(); stag(); };
+    // الحرف: تتبّع بالإصبع + تدريب النطق
+    function trace(l) {
+        var c = $('tc'), x = c.getContext('2d');
+        var d = 0, ink = 0;
+        var bg = function () { x.clearRect(0, 0, c.width, c.height); x.font = 'bold 210px "IBM Plex Sans Arabic",Tahoma'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = 'rgba(120,150,135,.25)'; x.fillText(l[0], c.width / 2, c.height / 2 + 10); x.lineWidth = 15; x.lineCap = 'round'; x.lineJoin = 'round'; x.strokeStyle = '#2f8a69'; };
+        bg();
+        var pt = function (e) { var r = c.getBoundingClientRect(); return [(e.clientX - r.left) * c.width / r.width, (e.clientY - r.top) * c.height / r.height]; };
+        var gp = function (e) { var t = e.touches && e.touches.length ? e.touches[0] : e; return pt(t); };
+        var dn = function (e) { d = 1; try {
+            c.setPointerCapture(e.pointerId);
+        }
+        catch (x) { } var _a = __read(gp(e), 2), a = _a[0], b = _a[1]; x.beginPath(); x.moveTo(a, b); x.lineTo(a + .1, b + .1); x.stroke(); sfx.pop(); if (e.cancelable)
+            e.preventDefault(); };
+        var mvf = function (e) { if (!d)
+            return; var _a = __read(gp(e), 2), a = _a[0], b = _a[1]; x.lineTo(a, b); x.stroke(); x.beginPath(); x.moveTo(a, b); ink++; if (e.cancelable)
+            e.preventDefault(); };
+        var upf = function () { d = 0; };
+        if (window.PointerEvent) {
+            c.onpointerdown = dn;
+            c.onpointermove = mvf;
+            c.onpointerup = upf;
+            c.onpointercancel = upf;
+        }
+        else {
+            c.addEventListener('touchstart', dn);
+            c.addEventListener('touchmove', mvf);
+            c.addEventListener('touchend', upf);
+            c.onmousedown = dn;
+            c.onmousemove = mvf;
+            document.addEventListener('mouseup', upf);
+        }
+        $('tcl').onclick = function () { bg(); ink = 0; };
+        $('tcd').onclick = function () { if (ink < 8)
+            return toast('ارسمي الحرف أولًا ✍️'); completeActivity('تتبع حرف ' + l[1], 3); };
+    }
+    function mic(l) { $('mic').onclick = function () { var SR = window.SpeechRecognition || window.webkitSpeechRecognition; if (!SR)
+        return toast('جهازك لا يدعم التعرف على الصوت، جرّبي متصفح Chrome'); var r = new SR(), f = $('micfb'); r.lang = 'ar-SA'; f.className = 'feedback show'; f.textContent = '🎤 أستمع إليك... انطقي: ' + l[1]; r.onresult = function (e) { var t = strip(e.results[0][0].transcript), ok = t.includes(strip(l[1])) || t.includes(strip(l[2])); f.className = 'feedback show ' + (ok ? 'ok' : 'no'); f.textContent = ok ? '🎉 نطق ممتاز! سمعتك تقولين: ' + t : 'سمعتك تقولين: ' + t + ' — استمعي إلى اسم الحرف ثم حاولي مجددًا'; if (ok) {
+        sfx.ok();
+        confetti(60);
+    }
+    else
+        sfx.no(); }; r.onerror = function () { f.className = 'feedback show no'; f.textContent = 'تعذّر التسجيل، تأكدي من السماح بالميكروفون'; }; try {
+        r.start();
+    }
+    catch (e) { } }; }
+    var _sl = showLetterDetail;
+    showLetterDetail = function () { _sl(); var l = letters[selectedLetter], d = document.createElement('div'); d.innerHTML = '<div class="sectionhead"><div><h2>✍️ تتبّعي الحرف بإصبعك</h2><p>ارسمي فوق الحرف الباهت</p></div></div><div class="trace"><canvas id="tc" width="320" height="260"></canvas></div><div class="toolbar" style="margin-top:10px;justify-content:center"><button class="btn ghost small" id="tcl">🧽 مسح</button><button class="btn primary small" id="tcd">أنهيت التتبع ✓</button><button class="btn soft small" id="mic">🎤 جرّبي النطق</button></div><div id="micfb" class="feedback" style="margin-top:8px"></div>'; $('letterDetail').append(d); trace(l); mic(l); };
+    // لعبة الذاكرة
+    var EM = '🦁,🦆,🍎,🦊,🐪,🐎,🐑,🐻,🌽,🍒,🌸,🐟,☀️,🦅,🐸,✈️,✉️,🍇,🦌,🦋,🌙,📖,🍋,🍌,🐝,🌙,🌹,✋'.split(',');
+    var gs = document.createElement('section');
+    gs.className = 'view';
+    gs.id = 'v-games';
+    gs.innerHTML = '<div class="pagehead"><div><h1>ألعاب الحروف 🎮</h1><p>اقلبي البطاقات وطابقي كل حرف مع كلمته المصوّرة.</p></div><button class="btn primary" id="gnew">🔄 لعبة جديدة</button></div><div class="panel"><div class="toolbar" style="margin-bottom:12px"><span class="tag" id="gm">الحركات: 0</span><span class="tag gold" id="gp">الأزواج: 0/6</span></div><div class="mg" id="mg"></div></div>';
+    $('v-settings').after(gs);
+    navByRole['طالبة'] && navByRole['طالبة'].push(['games', '🎮', 'ألعاب']);    function game() {
+        var idx = __spreadArray([], __read(Array(28).keys()), false).sort(function () { return Math.random() - .5; }).slice(0, 6), cards = idx.flatMap(function (i) { return [{ i: i, t: letters[i][0], k: 'l' }, { i: i, t: EM[i] || '❓', k: 'e' }]; }).sort(function () { return Math.random() - .5; });
+        var a = null, lock = 0, mv = 0, ok = 0;
+        var g = $('mg');
+        g.innerHTML = cards.map(function (c, n) { return "<button class=\"mc\" data-n=\"".concat(n, "\"><span class=\"mf\">\u061F</span><span class=\"mk ").concat(c.k, "\">").concat(c.t, "</span></button>"); }).join('');
+        $('gm').textContent = 'الحركات: 0';
+        $('gp').textContent = 'الأزواج: 0/6';
+        g.querySelectorAll('.mc').forEach(function (b) { return b.onclick = function () { if (lock || b.classList.contains('on') || b.classList.contains('done'))
+            return; b.classList.add('on'); sfx.pop(); var c = cards[+b.dataset.n]; if (!a) {
+            a = { b: b, c: c };
+            return;
+        } mv++; $('gm').textContent = 'الحركات: ' + mv; if (a.c.i === c.i) {
+            [a.b, b].forEach(function (x) { x.classList.remove('on'); x.classList.add('done'); });
+            ok++;
+            sfx.ok();
+            say(letters[c.i][2]);
+            $('gp').textContent = 'الأزواج: ' + ok + '/6';
+            a = null;
+            if (ok === 6)
+                setTimeout(function () { completeActivity('لعبة الذاكرة ' + new Date().toISOString().slice(0, 10), 5); confetti(200); }, 500);
+        }
+        else {
+            lock = 1;
+            var p_1 = a.b;
+            a = null;
+            sfx.no();
+            setTimeout(function () { p_1.classList.remove('on'); b.classList.remove('on'); lock = 0; }, 850);
+        } }; });
+    }
+    $('gnew').onclick = game;
+    var _nv = navigate;
+    navigate = function (id) { _nv(id); if (id === 'games')
+        game(); stag(); };
+})();
+</script>
+<script id="hw">"use strict";
+var __read = (this && this.__read) || function (o, n) {
+    var m = typeof Symbol === "function" && o[Symbol.iterator];
+    if (!m) return o;
+    var i = m.call(o), r, ar = [], e;
+    try {
+        while ((n === void 0 || n-- > 0) && !(r = i.next()).done) ar.push(r.value);
+    }
+    catch (error) { e = { error: error }; }
+    finally {
+        try {
+            if (r && !r.done && (m = i["return"])) m.call(i);
+        }
+        finally { if (e) throw e.error; }
+    }
+    return ar;
+};
+var __spreadArray = (this && this.__spreadArray) || function (to, from, pack) {
+    if (pack || arguments.length === 2) for (var i = 0, l = from.length, ar; i < l; i++) {
+        if (ar || !(i in from)) {
+            if (!ar) ar = Array.prototype.slice.call(from, 0, i);
+            ar[i] = from[i];
+        }
+    }
+    return to.concat(ar || Array.prototype.slice.call(from));
+};
+(function () {
+    var $ = function (id) { return document.getElementById(id); }, today = function () { return new Date().toISOString().slice(0, 10); }, staff = function (u) { return u && (u.role === 'مديرة' || u.role === 'معلمة'); }, fmt = function (t) { return t ? new Date(t).toLocaleString('ar', { dateStyle: 'short', timeStyle: 'short' }) : ''; }, nm = function (id) { return (db.users.find(function (x) { return x.id === id; }) || { name: 'حساب محذوف' }).name; }, cls = function (u) { return u.grade + ' - ' + u.classNo; };
+    db.seen = db.seen || {};
+    // الواجبات في مكان بارز لقائمة الطالبة (ثاني عنصر ليظهر في شريط الجوال)
+    var sn = navByRole['طالبة'], ai = sn.findIndex(function (x) { return x[0] === 'assignments'; });
+    if (ai > 1) {
+        var it = sn.splice(ai, 1)[0];
+        sn.splice(1, 0, it);
+    }
+    function badges() {
+        document.querySelectorAll('.nb').forEach(function (e) { return e.remove(); });
+        var u = me();
+        if (!u)
+            return;
+        var n = 0;
+        if (u.role === 'طالبة')
+            n = db.assignments.filter(function (a) { return a.studentId === u.id && !a.done; }).length;
+        else if (staff(u))
+            n = db.assignments.filter(function (a) { return a.done && (a.doneAt || 0) > (db.seen[u.id] || 0); }).length;
+        if (n)
+            document.querySelectorAll('[data-go="assignments"]').forEach(function (b) { var i = document.createElement('i'); i.className = 'nb'; i.textContent = n; b.append(i); });
+    }
+    var _bn = buildNav;
+    buildNav = function () { _bn(); badges(); };
+    function groups() { var m = new Map(); db.assignments.forEach(function (a) { var k = a.groupId || a.id; if (!m.has(k))
+        m.set(k, []); m.get(k).push(a); }); return __spreadArray([], __read(m.entries()), false).reverse(); }
+    function opts() {
+        var ss = db.users.filter(function (x) { return x.role === 'طالبة' && x.active !== false; }), gr = __spreadArray([], __read(new Set(ss.map(function (x) { return x.grade; }).filter(Boolean))), false), cl = __spreadArray([], __read(new Set(db.classes.concat(ss.map(cls)))), false).filter(function (c) { return ss.some(function (x) { return cls(x) === c; }); });
+        return "<option value=\"all\">\uD83C\uDF0D \u062C\u0645\u064A\u0639 \u0627\u0644\u0637\u0627\u0644\u0628\u0627\u062A (".concat(ss.length, ")</option>").concat(gr.length ? "<optgroup label=\"\u062D\u0633\u0628 \u0627\u0644\u0635\u0641\">".concat(gr.map(function (g) { return "<option value=\"grade:".concat(esc(g), "\">\uD83D\uDCDA \u0643\u0644 ").concat(esc(g), " (").concat(ss.filter(function (x) { return x.grade === g; }).length, ")</option>"); }).join(''), "</optgroup>") : '').concat(cl.length ? "<optgroup label=\"\u062D\u0633\u0628 \u0627\u0644\u0641\u0635\u0644\">".concat(cl.map(function (c) { return "<option value=\"class:".concat(esc(c), "\">\uD83C\uDFEB ").concat(esc(c), " (").concat(ss.filter(function (x) { return cls(x) === c; }).length, ")</option>"); }).join(''), "</optgroup>") : '', "<optgroup label=\"\u0637\u0627\u0644\u0628\u0629 \u0645\u062D\u062F\u062F\u0629\">").concat(ss.map(function (x) { return "<option value=\"stu:".concat(x.id, "\">\uD83D\uDC69\u200D\uD83C\uDF93 ").concat(esc(x.name), "</option>"); }).join(''), "</optgroup>");
+    }
+    function late(a) { return !a.done && a.dueDate && a.dueDate < today(); }
+    function stuView(sid, ro) {
+        var mine = db.assignments.filter(function (a) { return a.studentId === sid; }), p = mine.filter(function (a) { return !a.done; }), d = mine.filter(function (a) { return a.done; }), pts = d.reduce(function (n, a) { return n + (a.earned || 0); }, 0);
+        var card = function (a) {
+            var _a;
+            return a.done ? "<div class=\"hw ok\"><h3>\u2705 ".concat(esc(a.title), "</h3><span class=\"tag\">\u062A\u0645 \u0627\u0644\u062A\u0633\u0644\u064A\u0645 ").concat(fmt(a.doneAt), "</span> <span class=\"tag gold\">\u2B50 +").concat(a.earned || 0, " \u0646\u0642\u0637\u0629</span>").concat(a.answer ? "<p class=\"muted\" style=\"margin:8px 0 0\">\u0625\u062C\u0627\u0628\u062A\u0643: ".concat(esc(a.answer), "</p>") : '', "</div>") :
+                "<div class=\"hw ".concat(late(a) ? 'late' : '', "\"><h3>\uD83D\uDCDD ").concat(esc(a.title), "</h3><p class=\"muted\" style=\"margin:0 0 8px\">").concat(esc(a.desc || ''), "</p><span class=\"tag\">\uD83D\uDCC5 ").concat(esc(a.dueDate || ''), "</span> <span class=\"tag gold\">\u2B50 ").concat((_a = a.points) !== null && _a !== void 0 ? _a : 10, " \u0646\u0642\u0637\u0629</span>").concat(late(a) ? ' <span class="tag red">متأخر</span>' : '').concat(ro ? '' : "<textarea id=\"ans_".concat(a.id, "\" placeholder=\"\u270D\uFE0F \u0627\u0643\u062A\u0628\u064A \u0625\u062C\u0627\u0628\u062A\u0643 \u0623\u0648 \u0645\u0644\u0627\u062D\u0638\u062A\u0643 \u0647\u0646\u0627 (\u0627\u062E\u062A\u064A\u0627\u0631\u064A)\"></textarea><button class=\"btn primary\" onclick=\"submitAssignment('").concat(a.id, "')\">\uD83D\uDCE4 \u062A\u0633\u0644\u064A\u0645 \u0627\u0644\u0648\u0627\u062C\u0628</button>"), "</div>");
+        };
+        return "<div class=\"stats\"><div class=\"stat\"><div class=\"sico\">\u23F3</div><div><strong>".concat(p.length, "</strong><small>\u0628\u0627\u0646\u062A\u0638\u0627\u0631 \u0627\u0644\u0625\u0646\u062C\u0627\u0632</small></div></div><div class=\"stat\"><div class=\"sico\">\u2705</div><div><strong>").concat(d.length, "</strong><small>\u062A\u0645 \u062A\u0633\u0644\u064A\u0645\u0647\u0627</small></div></div><div class=\"stat\"><div class=\"sico\">\u2B50</div><div><strong>").concat(pts, "</strong><small>\u0646\u0642\u0627\u0637 \u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A</small></div></div></div>").concat(p.length ? "<h2 style=\"font-size:17px\">\u0648\u0627\u062C\u0628\u0627\u062A \u062A\u0646\u062A\u0638\u0631\u0643</h2>".concat(p.map(card).join('')) : '<div class="empty">🎉 لا توجد واجبات مطلوبة الآن، أحسنتِ!</div>').concat(d.length ? "<h2 style=\"font-size:17px\">\u0627\u0644\u0645\u064F\u0633\u0644\u064E\u0651\u0645\u0629</h2>".concat(d.slice().reverse().map(card).join('')) : '');
+    }
+    function staffView() {
+        var u = me(), prev = db.seen[u.id] || 0, all = db.assignments.filter(function (a) { return a.done; }).sort(function (a, b) { return (b.doneAt || 0) - (a.doneAt || 0); });
+        var f = "<div class=\"hw\"><h3>\u2795 \u0625\u0633\u0646\u0627\u062F \u0648\u0627\u062C\u0628 \u062C\u062F\u064A\u062F</h3><div class=\"field\"><label>\u0639\u0646\u0648\u0627\u0646 \u0627\u0644\u0648\u0627\u062C\u0628</label><input id=\"assTitle\" placeholder=\"\u0645\u062B\u0627\u0644: \u0642\u0631\u0627\u0621\u0629 \u062D\u0631\u0641 \u0627\u0644\u0628\u0627\u0621\"></div><div class=\"field\"><label>\u062A\u0639\u0644\u064A\u0645\u0627\u062A \u0627\u0644\u0648\u0627\u062C\u0628</label><textarea id=\"assDesc\" rows=\"2\" placeholder=\"\u0627\u0643\u062A\u0628\u064A \u0627\u0644\u0645\u0637\u0644\u0648\u0628 \u0645\u0646 \u0627\u0644\u0637\u0627\u0644\u0628\u0627\u062A\"></textarea></div><div class=\"field\"><label>\u0625\u0633\u0646\u0627\u062F \u0627\u0644\u0648\u0627\u062C\u0628 \u0625\u0644\u0649</label><select id=\"assTarget\">".concat(opts(), "</select></div><div class=\"formgrid\"><div class=\"field\"><label>\u0622\u062E\u0631 \u0645\u0648\u0639\u062F \u0644\u0644\u062A\u0633\u0644\u064A\u0645</label><input id=\"assDate\" type=\"date\" value=\"").concat(today(), "\"></div><div class=\"field\"><label>\u0627\u0644\u0646\u0642\u0627\u0637 \u0639\u0646\u062F \u0627\u0644\u062A\u0633\u0644\u064A\u0645</label><input id=\"assPts\" type=\"number\" min=\"0\" max=\"100\" value=\"10\"></div></div><button class=\"btn primary\" onclick=\"createAssignment()\">\uD83D\uDCE8 \u0625\u0633\u0646\u0627\u062F \u0627\u0644\u0648\u0627\u062C\u0628</button></div>");
+        var rec = "<h2 style=\"font-size:17px\">\uD83D\uDCE5 \u0622\u062E\u0631 \u0627\u0644\u062A\u0633\u0644\u064A\u0645\u0627\u062A ".concat(all.filter(function (a) { return (a.doneAt || 0) > prev; }).length ? "<span class=\"tag red\">".concat(all.filter(function (a) { return (a.doneAt || 0) > prev; }).length, " \u062C\u062F\u064A\u062F</span>") : '', "</h2><div class=\"panel\">").concat(all.slice(0, 8).map(function (a) { return "<div class=\"sub\"><span class=\"f\"><b>".concat(esc(nm(a.studentId)), "</b> \u0633\u0644\u0651\u0645\u062A \u00AB").concat(esc(a.title), "\u00BB</span>").concat((a.doneAt || 0) > prev ? '<span class="tag red">جديد</span>' : '', "<span class=\"tag gold\">+").concat(a.earned || 0, "</span><small class=\"muted\">").concat(fmt(a.doneAt), "</small></div>"); }).join('') || '<div class="empty">لا توجد تسليمات بعد.</div>', "</div>");
+        var gs = groups().map(function (_a) {
+            var _b;
+            var _c = __read(_a, 2), k = _c[0], g = _c[1];
+            var d = g.filter(function (a) { return a.done; }).length, pc = Math.round(d / g.length * 100), f0 = g[0];
+            return "<div class=\"hw\"><div class=\"row\" style=\"display:flex;gap:8px;align-items:center;flex-wrap:wrap\"><h3 style=\"flex:1;margin:0\">".concat(esc(f0.title), "</h3><button class=\"btn danger small\" onclick=\"delAssign('").concat(k, "')\">\uD83D\uDDD1 \u062D\u0630\u0641</button></div><div style=\"margin:6px 0\"><span class=\"tag\">\uD83C\uDFAF ").concat(esc(f0.target || 'الطالبة: ' + nm(f0.studentId)), "</span> <span class=\"tag\">\uD83D\uDCC5 ").concat(esc(f0.dueDate || ''), "</span> <span class=\"tag gold\">\u2B50 ").concat((_b = f0.points) !== null && _b !== void 0 ? _b : 10, "</span></div><div class=\"progress\"><span style=\"width:").concat(pc, "%\"></span></div><small class=\"muted\">\u0633\u0644\u0651\u0645\u062A ").concat(d, " \u0645\u0646 ").concat(g.length, " (").concat(pc, "\u066A)</small><details><summary>\u0639\u0631\u0636 \u0627\u0644\u0637\u0627\u0644\u0628\u0627\u062A</summary><div class=\"tablewrap\" style=\"margin-top:8px\"><table><tr><th>\u0627\u0644\u0637\u0627\u0644\u0628\u0629</th><th>\u0627\u0644\u062D\u0627\u0644\u0629</th><th>\u0627\u0644\u0648\u0642\u062A</th><th>\u0627\u0644\u0625\u062C\u0627\u0628\u0629</th></tr>").concat(g.map(function (a) { return "<tr><td>".concat(esc(nm(a.studentId)), "</td><td>").concat(a.done ? '<span class="tag">✓ سلّمت</span>' : late(a) ? '<span class="tag red">متأخرة</span>' : '<span class="tag gold">قيد التنفيذ</span>', "</td><td>").concat(fmt(a.doneAt), "</td><td title=\"").concat(esc(a.answer || ''), "\">").concat(esc((a.answer || '—').slice(0, 60)), "</td></tr>"); }).join(''), "</table></div></details></div>");
+        }).join('') || '<div class="empty">لم تُسنَد واجبات بعد.</div>';
+        return f + rec + "<h2 style=\"font-size:17px\">\uD83D\uDCDA \u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A \u0627\u0644\u0645\u0633\u0646\u062F\u0629</h2>" + gs;
+    }
+    renderAssignments = function () {
+        var u = me();
+        if (!u)
+            return;
+        var b = $('assignmentList');
+        b.style.cssText = 'background:none;border:0;box-shadow:none;padding:0';
+        if (u.role === 'طالبة')
+            b.innerHTML = stuView(u.id, false);
+        else if (u.role === 'ولي أمر') {
+            b.innerHTML = u.linkedStudent ? stuView(u.linkedStudent, true) : '<div class="empty">لم تُربط طالبة بحسابك.</div>';
+        }
+        else {
+            b.innerHTML = staffView();
+        }
+        badges();
+    };
+    var _nvh = navigate;
+    navigate = function (id) { _nvh(id); var u = me(); if (id === 'assignments' && staff(u)) {
+        db.seen[u.id] = Date.now();
+        save();
+        badges();
+    } };
+    createAssignment = function () {
+        var t = $('assTitle').value.trim(), sel = $('assTarget').value, pt = Math.max(0, Math.min(100, parseInt($('assPts').value) || 0));
+        if (!t) {
+            toast('أدخلي عنوان الواجب');
+            return;
+        }
+        var ss = db.users.filter(function (x) { return x.role === 'طالبة' && x.active !== false; });
+        var list, label;
+        if (sel === 'all') {
+            list = ss;
+            label = 'جميع الطالبات';
+        }
+        else if (sel.startsWith('grade:')) {
+            var g_1 = sel.slice(6);
+            list = ss.filter(function (x) { return x.grade === g_1; });
+            label = 'كل ' + g_1;
+        }
+        else if (sel.startsWith('class:')) {
+            var c_1 = sel.slice(6);
+            list = ss.filter(function (x) { return cls(x) === c_1; });
+            label = 'فصل ' + c_1;
+        }
+        else {
+            var x = ss.find(function (y) { return y.id === sel.slice(4); });
+            list = x ? [x] : [];
+            label = 'الطالبة: ' + (x ? x.name : '');
+        }
+        if (!list.length) {
+            toast('لا توجد طالبات في هذا التحديد');
+            return;
+        }
+        var gid = uid(), d = $('assDate').value || today(), desc = $('assDesc').value;
+        list.forEach(function (x) { return db.assignments.push({ id: uid(), groupId: gid, title: t, desc: desc, studentId: x.id, target: label, dueDate: d, points: pt, done: false, createdAt: Date.now(), by: session }); });
+        save();
+        db.seen[session] = db.seen[session] || Date.now();
+        renderAssignments();
+        toast('تم إسناد الواجب إلى ' + (list.length === 1 ? 'طالبة واحدة' : list.length === 2 ? 'طالبتين' : list.length + (list.length > 10 ? ' طالبة' : ' طالبات')) + ' ✓');
+        window.confetti && confetti(70, .5, .3);
+    };
+    submitAssignment = function (id) {
+        var _a;
+        var a = db.assignments.find(function (x) { return x.id === id; }), u = me();
+        if (!a || a.done || !u || a.studentId !== u.id)
+            return;
+        var t = $('ans_' + id), pt = (_a = a.points) !== null && _a !== void 0 ? _a : 10;
+        a.done = true;
+        a.doneAt = Date.now();
+        a.answer = t ? t.value.trim().slice(0, 1000) : '';
+        a.earned = pt;
+        db.activity.push({ userId: u.id, name: 'واجب: ' + a.title, points: pt, at: new Date().toISOString(), assignmentId: id });
+        save();
+        renderAssignments();
+        try {
+            renderHome();
+        }
+        catch (e) { }
+        window.confetti && confetti(160);
+        toast('🎉 تم التسليم وأُضيف لكِ ' + pt + ' نقطة');
+    };
+    window.delAssign = function (k) { if (!confirm('حذف هذا الواجب لجميع الطالبات؟ (النقاط المكتسبة تبقى)'))
+        return; db.assignments = db.assignments.filter(function (a) { return (a.groupId || a.id) !== k; }); save(); renderAssignments(); };
+    // لوحات الرئيسية
+    var _rh = renderHome;
+    renderHome = function () {
+        _rh();
+        var o = $('hwHome');
+        if (o)
+            o.remove();
+        var u = me();
+        if (!u || !$('homeStats'))
+            return;
+        var d = document.createElement('div');
+        d.id = 'hwHome';
+        d.className = 'panel';
+        d.style.marginBottom = '14px';
+        if (u.role === 'طالبة') {
+            var p = db.assignments.filter(function (a) { return a.studentId === u.id && !a.done; });
+            d.innerHTML = "<div class=\"sub\"><span class=\"f\"><b>\uD83D\uDCDD \u0648\u0627\u062C\u0628\u0627\u062A\u064A</b><br><small class=\"muted\">".concat(p.length ? "\u0644\u062F\u064A\u0643\u0650 ".concat(p.length, " \u0648\u0627\u062C\u0628 \u0628\u0627\u0646\u062A\u0638\u0627\u0631 \u0627\u0644\u0625\u0646\u062C\u0627\u0632") : 'لا توجد واجبات مطلوبة 🎉', "</small></span>").concat(p.slice(0, 2).map(function (a) { return "<span class=\"tag ".concat(late(a) ? 'red' : '', "\">").concat(esc(a.title), "</span>"); }).join(''), "<button class=\"btn gold small\" onclick=\"navigate('assignments')\">").concat(p.length ? 'ابدئي الآن' : 'عرض', "</button></div>");
+        }
+        else if (staff(u)) {
+            var all = db.assignments.filter(function (a) { return a.done; }).sort(function (a, b) { return (b.doneAt || 0) - (a.doneAt || 0); }), nw = all.filter(function (a) { return (a.doneAt || 0) > (db.seen[u.id] || 0); }).length;
+            d.innerHTML = "<div class=\"sub\"><b class=\"f\">\uD83D\uDCE5 \u0622\u062E\u0631 \u062A\u0633\u0644\u064A\u0645\u0627\u062A \u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A ".concat(nw ? "<span class=\"tag red\">".concat(nw, " \u062C\u062F\u064A\u062F</span>") : '', "</b><button class=\"btn soft small\" onclick=\"navigate('assignments')\">\u0627\u0644\u0648\u0627\u062C\u0628\u0627\u062A</button></div>").concat(all.slice(0, 5).map(function (a) { return "<div class=\"sub\"><span class=\"f\"><b>".concat(esc(nm(a.studentId)), "</b> \u2014 ").concat(esc(a.title), "</span><span class=\"tag gold\">+").concat(a.earned || 0, "</span><small class=\"muted\">").concat(fmt(a.doneAt), "</small></div>"); }).join('') || '<small class="muted">لا توجد تسليمات بعد.</small>');
+        }
+        else
+            return;
+        $('homeStats').after(d);
+        badges();
+    };
+})();
+</script>
+</body></html>
